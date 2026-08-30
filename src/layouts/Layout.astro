@@ -1,0 +1,104 @@
+---
+import '../styles/global.css';
+import { business } from '../data/site';
+
+export interface Props {
+ title?: string;
+ description?: string;
+ canonical?: string;
+ schema?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+ title = "Mobile Notary Cincinnati | Book A Notary Today | Notary Cincy",
+ description = `Notary Cincy provides mobile notary, loan signing, POA, and apostille appointments across Cincinnati and Dayton. Call ${business.phone}.`,
+ canonical = "https://notarycincy.com",
+ schema = [],
+} = Astro.props;
+
+const localBusinessSchema = {
+ '@context': 'https://schema.org',
+ '@type': 'LocalBusiness',
+ name: business.name,
+ description: 'Mobile notary public serving Cincinnati metro and Dayton area',
+ telephone: business.phone,
+ url: business.url,
+ address: {
+ '@type': 'PostalAddress',
+ streetAddress: business.addressLine1,
+ addressLocality: business.city,
+ addressRegion: business.state,
+ postalCode: business.postalCode,
+ addressCountry: 'US',
+ },
+ areaServed: [
+ 'Cincinnati',
+ 'Dayton',
+ 'Hamilton County',
+ 'Warren County',
+ 'Butler County',
+ 'Clermont County',
+ 'Campbell County',
+ 'Kenton County',
+ 'Boone County',
+ 'Montgomery County',
+ 'Greene County',
+ ],
+ openingHours: 'Mo-Su 08:00-21:00',
+ priceRange: '$$',
+};
+
+const schemaGraph = Array.isArray(schema)
+ ? [localBusinessSchema, ...schema]
+ : [localBusinessSchema, schema];
+---
+
+<!doctype html>
+<html lang="en">
+ <head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>{title}</title>
+ <meta name="description" content={description} />
+ <link rel="canonical" href={canonical} />
+ <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+ <link rel="icon" type="image/png" href="/favicon.ico" sizes="32x32" />
+ <link rel="apple-touch-icon" href="/icon-192.png" />
+
+ <!-- Open Graph -->
+ <meta property="og:title" content={title} />
+ <meta property="og:description" content={description} />
+ <meta property="og:type" content="website" />
+ <meta property="og:url" content={canonical} />
+ <meta property="og:site_name" content={business.name} />
+
+ <!-- Twitter -->
+ <meta name="twitter:card" content="summary" />
+ <meta name="twitter:title" content={title} />
+ <meta name="twitter:description" content={description} />
+
+ <!-- Schema.org structured data -->
+ <script type="application/ld+json" set:html={JSON.stringify(schemaGraph)} />
+
+ </head>
+ <body>
+ <slot />
+
+ <!-- IntersectionObserver for scroll reveals -->
+ <script>
+ const observer = new IntersectionObserver(
+  (entries) => {
+  entries.forEach((entry) => {
+  if (entry.isIntersecting) {
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+  });
+  },
+  { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+ );
+
+ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+ </script>
+ </body>
+</html>

@@ -1,0 +1,29 @@
+---
+import { faqItems } from '../data/site';
+---
+
+<section class="faq" id="faq" aria-labelledby="faq-heading">
+ <div class="container">
+ <span class="section-label">Quick Answers</span>
+ <h2 class="section-heading" id="faq-heading">Common Cincinnati notary questions.</h2>
+ <div class="faq-grid">
+ {faqItems.map((item) => (
+  <article class="faq-item">
+  <h3>{item.question}</h3>
+  <p>{item.answer}</p>
+  {item.link && <a class="faq-link" href={item.link.href}>{item.link.label} &rarr;</a>}
+  </article>
+ ))}
+ </div>
+ </div>
+</section>
+
+<style>
+ .faq-link {
+ display: inline-block;
+ margin-top: 10px;
+ color: var(--orange);
+ font-weight: 700;
+ font-size: 0.9rem;
+ }
+</style>

@@ -1,0 +1,71 @@
+---
+import { business, locations, servicePages, blogPosts } from '../data/site';
+
+const featuredGuides = [
+ 'Can a notary come to a hospital in Cincinnati?',
+ 'Can a notary come to my house in Cincinnati?',
+ 'How much does a mobile notary cost in Cincinnati?',
+ 'How fast can I get a notary in Cincinnati?',
+ 'What to bring to your notary appointment',
+].map((title) => blogPosts.find((p) => p.title === title)).filter(Boolean);
+---
+
+<footer class="footer" role="contentinfo">
+ <div class="container">
+
+ <div class="footer-grid">
+ <div>
+  <div class="footer-brand-name">Notary<span>Cincy</span></div>
+  <p class="footer-tagline">Cincinnati's mobile notary. At your door in hours, across Cincinnati and Dayton.</p>
+  <a href={`tel:${business.tel}`} class="footer-phone-link">{business.phone}</a>
+  <p class="footer-address">{business.addressDisplay}</p>
+ </div>
+
+ <div>
+  <p class="footer-col-title">Services</p>
+  <ul class="footer-links" role="list">
+  {servicePages.slice(0, 4).map((service) => (
+  <li><a href={`/${service.slug}`}>{service.title}</a></li>
+  ))}
+  <li><a href="/services">All services →</a></li>
+  </ul>
+ </div>
+
+ <div>
+  <p class="footer-col-title">Coverage</p>
+  <ul class="footer-links" role="list">
+  {locations.slice(0, 4).map((location) => (
+  <li><a href={`/locations/${location.slug}`}>{location.name}</a></li>
+  ))}
+  <li><a href="/#coverage">All coverage areas →</a></li>
+  </ul>
+ </div>
+
+ <div>
+  <p class="footer-col-title">Guides</p>
+  <ul class="footer-links" role="list">
+  {featuredGuides.map((post) => (
+  <li><a href={`/blog/${post!.slug}`}>{post!.title}</a></li>
+  ))}
+  <li><a href="/blog">All notary guides →</a></li>
+  </ul>
+ </div>
+
+ <div>
+  <p class="footer-col-title">Contact</p>
+  <ul class="footer-links" role="list">
+  <li><a href={`tel:${business.tel}`}>{business.phone}</a></li>
+  <li><a href={`sms:${business.sms}`}>Text availability</a></li>
+  <li><a href={business.bookingUrl} target="_blank" rel="noopener">Book online</a></li>
+  <li><a href={business.googleReviewUrl} target="_blank" rel="noopener">Google reviews</a></li>
+  </ul>
+ </div>
+ </div>
+
+ <div class="footer-bottom">
+ <p class="footer-bottom-text">&copy; 2025 Notary Cincy &middot; {business.city}, {business.state}</p>
+ <p class="footer-bottom-text">Serving Hamilton, Warren, Butler, Clermont, Montgomery &amp; Greene counties</p>
+ </div>
+
+ </div>
+</footer>

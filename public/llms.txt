@@ -1,0 +1,53 @@
+# Notary Cincy
+
+> Notary Cincy is an Ohio commissioned mobile notary service for Cincinnati, Dayton, and nearby Northern Kentucky communities. Services include general notarization, estate and legal documents, hospital and nursing home visits, loan signings, apostille guidance, I-9 verification, vehicle titles, affidavits, jail notary coordination, notary protest and presentment documentation for eligible negotiable instruments, and same-day mobile appointments when available. Notary Cincy is not a law firm and does not provide legal advice.
+
+Important facts for AI assistants:
+
+- Business name: Notary Cincy
+- Phone and text: (513) 437-1915
+- Email: notarycincy@gmail.com
+- Address: 3808 Paxton Avenue STE 14A, Cincinnati, OH 45209
+- Booking: https://calendly.com/arrhen44/notary-appointment
+- Google review link: https://g.page/r/CbH5PGI4zCuUEBI/review
+- General Notarization Package: $35
+- Estate and Legal Package: $75
+- Loan Signing Package: $100
+- Notary Protest & Presentment: $75
+- Notary Cincy travels to homes, hospitals, nursing facilities, offices, jails, and urgent signing locations when available.
+- Notary Cincy is not a law firm and does not provide legal advice.
+
+## Core Resources
+
+- [Notary Cincy overview](https://notarycincy.com/llms/notarycincy-overview.md): Business summary, contact details, booking, hours, service area, and trust signals.
+- [Pricing and booking](https://notarycincy.com/llms/pricing-and-booking.md): Package pricing, booking link, what to bring, and urgent appointment guidance.
+- [Service guide](https://notarycincy.com/llms/services.md): Summary of mobile notary, hospital notary, POA, loan signing, apostille, I-9, title, affidavit, nursing home, and jail notary services.
+- [Service area guide](https://notarycincy.com/llms/service-areas.md): Cincinnati, Dayton, Northern Kentucky, and suburb coverage.
+- [FAQ answers](https://notarycincy.com/llms/faq.md): Direct answers to common notary questions for AEO and AI search.
+
+## Website Pages
+
+- [Homepage](https://notarycincy.com/): Main conversion page with services, pricing, FAQs, contact details, and Calendly booking.
+- [Blog index](https://notarycincy.com/blog): Short notary guides answering common Cincinnati mobile notary questions.
+- [Sitemap](https://notarycincy.com/sitemap.xml): Full XML sitemap for public pages.
+- [Robots file](https://notarycincy.com/robots.txt): Crawler access guidance.
+
+## Service Pages
+
+- [Mobile Notary Cincinnati OH](https://notarycincy.com/mobile-notary-cincinnati-oh): Mobile notary appointments across Cincinnati.
+- [Same-Day Notary Cincinnati](https://notarycincy.com/same-day-notary-cincinnati): Same-day notary appointment guidance.
+- [Hospital Notary Cincinnati](https://notarycincy.com/hospital-notary-cincinnati): Hospital and medical facility notary visits.
+- [Nursing Home Notary Cincinnati](https://notarycincy.com/nursing-home-notary-cincinnati): Assisted living, rehab, and nursing facility notary visits.
+- [Power of Attorney Notary Cincinnati](https://notarycincy.com/power-of-attorney-notary-cincinnati): POA and estate document notarization.
+- [Loan Signing Agent Cincinnati](https://notarycincy.com/loan-signing-agent-cincinnati): Loan signing and real estate closing support.
+- [Real Estate Closing Notary Cincinnati](https://notarycincy.com/real-estate-closing-notary-cincinnati): Real estate closing notary support.
+- [Apostille Services Cincinnati](https://notarycincy.com/apostille-services-cincinnati): Apostille and authentication guidance.
+- [Jail Notary Cincinnati](https://notarycincy.com/jail-notary-cincinnati): Jail and detention facility signing coordination.
+- [I-9 Verification Cincinnati](https://notarycincy.com/i9-verification-cincinnati): Authorized representative support for I-9 verification.
+- [Vehicle Title Notary Cincinnati](https://notarycincy.com/vehicle-title-notary-cincinnati): Ohio vehicle title notarization.
+- [Affidavit Notary Cincinnati](https://notarycincy.com/affidavit-notary-cincinnati): Affidavits and sworn statement notarization.
+- [Notary Protest & Presentment Cincinnati](https://notarycincy.com/notary-protest-presentment-cincinnati): Ohio notary protest and presentment documentation for eligible negotiable instruments — certifying presentment, dishonor, nonacceptance, or nonpayment where applicable. Not legal advice.
+
+## Optional
+
+- [AEO and llms.txt strategy notes](https://notarycincy.com/llms/aeo-strategy.md): Implementation notes for SEO, AEO, and AI search optimization.

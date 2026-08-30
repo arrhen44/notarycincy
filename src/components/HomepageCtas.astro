@@ -1,0 +1,33 @@
+---
+import { servicePages } from '../data/site';
+
+const featured = [
+ 'hospital-notary-cincinnati',
+ 'power-of-attorney-notary-cincinnati',
+ 'loan-signing-agent-cincinnati',
+].map((slug) => servicePages.find((page) => page.slug === slug));
+---
+
+<section class="home-ctas" aria-labelledby="urgent-heading">
+ <div class="container">
+ <div class="urgent-panel">
+ <div>
+  <span class="section-label">Urgent Documents</span>
+  <h2 class="section-heading" id="urgent-heading">Same-day help when clients cannot travel.</h2>
+  <p>
+  I provide mobile notary appointments for clients who can't travel - homes, hospitals,
+  nursing facilities, offices, and urgent document situations. I can be your same-day
+  backup when clients need documents signed fast.
+  </p>
+ </div>
+ <div class="urgent-links" role="list">
+  {featured.map((page) => page && (
+  <a href={`/${page.slug}`} role="listitem">
+  <strong>{page.title}</strong>
+  <span>{page.description}</span>
+  </a>
+  ))}
+ </div>
+ </div>
+ </div>
+</section>

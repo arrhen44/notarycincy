@@ -1,0 +1,4 @@
+Contact: mailto:arrhen44@gmail.com
+Preferred-Languages: en
+Canonical: https://notarycincy.com/.well-known/security.txt
+Policy: https://notarycincy.com/.well-known/security.txt

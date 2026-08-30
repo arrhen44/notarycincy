@@ -1,0 +1,349 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import StickyMobileCTA from '../components/StickyMobileCTA.astro';
+import { business, prices, servicePageRelatedLinks, servicePages, servicePageTitles, landingPageContent } from '../data/site';
+
+export function getStaticPaths() {
+ return servicePages.map((page) => ({ params: { slug: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props;
+const relatedLinks = servicePageRelatedLinks[page.slug] ?? [];
+const title = servicePageTitles[page.slug] ?? `${page.title} | Notary Cincy`;
+const canonical = `${business.url}/${page.slug}`;
+const content = landingPageContent[page.slug];
+
+const serviceSchema = {
+ '@context': 'https://schema.org',
+ '@type': 'Service',
+ name: page.title,
+ description: page.description,
+ provider: {
+  '@type': 'LocalBusiness',
+  name: business.name,
+  telephone: business.phone,
+  url: business.url,
+  address: {
+   '@type': 'PostalAddress',
+   streetAddress: business.addressLine1,
+   addressLocality: business.city,
+   addressRegion: business.state,
+   postalCode: business.postalCode,
+   addressCountry: 'US',
+  },
+ },
+ areaServed: 'Cincinnati and Dayton metro areas',
+ url: canonical,
+};
+
+const faqSchema = content?.faqs?.length ? {
+ '@context': 'https://schema.org',
+ '@type': 'FAQPage',
+ mainEntity: content.faqs.map((faq) => ({
+  '@type': 'Question',
+  name: faq.question,
+  acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+ })),
+} : null;
+
+const combinedSchema = faqSchema ? [serviceSchema, faqSchema] : serviceSchema;
+---
+
+<Layout title={title} description={page.description} canonical={canonical} schema={combinedSchema}>
+ <Nav />
+ <main>
+  <section class="subpage-hero">
+   <div class="container subpage-grid">
+    <div>
+     <span class="section-label">Mobile Notary Service</span>
+     <h1>{page.title}</h1>
+     {content ? (
+      <p class="short-answer">{content.shortAnswer}</p>
+     ) : (
+      <p>{page.description}</p>
+     )}
+     <div class="subpage-actions">
+      <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>
+       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5a19.79 19.79 0 01-2.9-8.72A2 2 0 012.15 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+       </svg>
+       Call/Text {business.phone}
+      </a>
+      <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Appointment</a>
+     </div>
+    </div>
+    <aside class="subpage-card">
+     <strong>Same-day mobile appointments</strong>
+     <p>Homes, hospitals, nursing facilities, offices, jails, and urgent document situations when available.</p>
+     <a href="/#pricing">View pricing</a>
+    </aside>
+   </div>
+  </section>
+
+  {content ? (
+   <>
+    <section class="content-section">
+     <div class="container content-grid">
+      <article>
+
+       <h2>Who this is for</h2>
+       <ul class="who-for-list">
+        {content.whoFor.map((item) => (
+         <li>{item}</li>
+        ))}
+       </ul>
+
+       <h2>What to bring</h2>
+       <ul class="bring-list">
+        {content.bring.map((item) => (
+         <li>{item}</li>
+        ))}
+       </ul>
+
+       <div class="mid-cta">
+        <p>Ready to schedule? Call or text now and we can confirm availability for your location and document.</p>
+        <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+       </div>
+
+       {(content.internalLinks.length > 0 || relatedLinks.length > 0) && (
+        <>
+         <h2>Related services and guides</h2>
+         <ul class="related-links" role="list">
+          {[...content.internalLinks, ...relatedLinks.filter(
+           (r) => !content.internalLinks.some((il) => il.href === r.href)
+          )].map((link) => (
+           <li>
+            <a href={link.href}>{link.label}</a>
+           </li>
+          ))}
+         </ul>
+        </>
+       )}
+
+       {content.faqs.length > 0 && (
+        <>
+         <h2>Frequently asked questions</h2>
+         <dl class="faq-list">
+          {content.faqs.map((faq) => (
+           <>
+            <dt>{faq.question}</dt>
+            <dd>{faq.answer}</dd>
+           </>
+          ))}
+         </dl>
+        </>
+       )}
+
+       <div class="bottom-cta">
+        <p>Questions before booking? Call or text and we'll walk you through the process.</p>
+        <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+        <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>
+       </div>
+
+      </article>
+      <aside class="price-stack">
+       <h3 class="price-stack-heading">Pricing</h3>
+       {prices.map((item) => (
+        <div>
+         <span>{item.name}</span>
+         <strong>{item.price}</strong>
+        </div>
+       ))}
+       <p class="price-note">Scope confirmed before each appointment. Travel fees may apply for longer distances.</p>
+      </aside>
+     </div>
+    </section>
+   </>
+  ) : (
+   <section class="content-section">
+    <div class="container content-grid">
+     <article>
+      <h2>What this service includes</h2>
+      <p>
+       Notary Cincy helps Cincinnati-area clients complete notarizations without traveling to an office.
+       Appointments are scheduled around the signer, document type, location, and ID availability.
+      </p>
+      <p>
+       For urgent matters, call or text with the document type, signer location, preferred time, and any facility
+       access details. If the document is outside the notary role, we will tell you before the appointment.
+      </p>
+      <h2>What to bring</h2>
+      <ul>
+       <li>Current government-issued photo ID for each signer.</li>
+       <li>The unsigned document, unless your document specifically instructs otherwise.</li>
+       <li>Any witnesses required by the document or receiving agency.</li>
+       <li>Facility room number, contact name, parking instructions, or attorney/title company details.</li>
+      </ul>
+      <p>
+       First appointment? Review <a href="/blog/what-to-bring-to-your-notary-appointment">what to bring to your
+       notary appointment</a> before we arrive.
+      </p>
+      {relatedLinks.length > 0 && (
+       <>
+        <h2>Related services and guides</h2>
+        <ul class="related-links" role="list">
+         {relatedLinks.map((link) => (
+          <li>
+           <a href={link.href}>{link.label}</a>
+          </li>
+         ))}
+        </ul>
+       </>
+      )}
+     </article>
+     <aside class="price-stack">
+      {prices.map((item) => (
+       <div>
+        <span>{item.name}</span>
+        <strong>{item.price}</strong>
+       </div>
+      ))}
+     </aside>
+    </div>
+   </section>
+  )}
+ </main>
+ <Footer />
+ <StickyMobileCTA />
+</Layout>
+
+<style>
+ .short-answer {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--off-white, #f5f5f0);
+  max-width: 60ch;
+ }
+
+ .who-for-list,
+ .bring-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 2rem;
+ }
+
+ .who-for-list li,
+ .bring-list li {
+  padding-left: 1.5rem;
+  position: relative;
+ }
+
+ .who-for-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--orange, #e87c2a);
+  font-weight: 700;
+ }
+
+ .bring-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--navy, #1a2744);
+  font-weight: 700;
+ }
+
+ .mid-cta {
+  background: var(--orange, #e87c2a);
+  color: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  margin: 2.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+ }
+
+ .mid-cta p {
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+  font-weight: 600;
+ }
+
+ .mid-cta .btn-primary {
+  background: #fff;
+  color: var(--orange, #e87c2a);
+  white-space: nowrap;
+ }
+
+ .mid-cta .btn-primary:hover {
+  background: rgba(255,255,255,0.9);
+ }
+
+ .faq-list {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+ }
+
+ .faq-list dt {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--navy, #1a2744);
+  margin-bottom: 0.4rem;
+ }
+
+ .faq-list dd {
+  margin: 0;
+  line-height: 1.7;
+  padding-left: 0;
+ }
+
+ .bottom-cta {
+  background: var(--navy, #1a2744);
+  color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+ }
+
+ .bottom-cta p {
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+  font-weight: 600;
+ }
+
+ .related-links {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  margin-bottom: 2rem;
+ }
+
+ .related-links a {
+  color: var(--orange, #e87c2a);
+  font-weight: 700;
+ }
+
+ .related-links a:hover {
+  text-decoration: underline;
+ }
+
+ .price-stack-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--navy, #1a2744);
+ }
+
+ .price-note {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 1rem;
+ }
+</style>

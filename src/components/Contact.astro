@@ -1,0 +1,154 @@
+---
+import { business } from '../data/site';
+---
+
+<section class="contact" id="contact" aria-labelledby="contact-heading">
+ <div class="container">
+
+ <div class="contact-grid">
+
+ <!-- Left: Phone + info -->
+ <div class="reveal" style="--index:0">
+  <span class="section-label">Get in Touch</span>
+  <h2 class="contact-info-title" id="contact-heading">Ready to book?</h2>
+  <p class="contact-copy">Pick a time online or call/text for urgent same-day availability.</p>
+
+  <a href={`tel:${business.tel}`} class="contact-phone">{business.phone}</a>
+  <a href={business.bookingUrl} class="contact-book-link" target="_blank" rel="noopener">Book online with Calendly</a>
+
+  <p class="contact-hours">
+  Monday – Sunday, 8am – 9pm<br />
+  Same-day appointments available<br />
+  Cincinnati metro &amp; Dayton area<br />
+  {business.addressDisplay}
+  </p>
+
+  <div class="contact-badges">
+  <span class="contact-badge"><span class="badge-dot"></span>NNA Certified</span>
+  <span class="contact-badge"><span class="badge-dot"></span>E&amp;O Insured</span>
+  <span class="contact-badge"><span class="badge-dot"></span>Background Screened</span>
+  </div>
+ </div>
+
+ <!-- Right: Booking CTA card -->
+ <div class="reveal" style="--index:1">
+  <div class="calendly-card" aria-label="Book a notary appointment">
+  <div class="calendly-card-header">
+   <div>
+   <span class="calendly-kicker">Schedule online</span>
+   <h3>Book your notary appointment</h3>
+   </div>
+  </div>
+  <div class="booking-cta-body">
+   <ul class="booking-steps">
+   <li><span class="step-num">1</span>Click the button below</li>
+   <li><span class="step-num">2</span>Pick a date &amp; time on Calendly</li>
+   <li><span class="step-num">3</span>We confirm within 15 minutes</li>
+   </ul>
+   <a href={business.bookingUrl} class="btn btn-book-cta" target="_blank" rel="noopener">
+   Book Online Now →
+   </a>
+   <p class="booking-cta-note">Opens in a new tab &middot; Takes about 60 seconds</p>
+   <div class="booking-cta-divider">or</div>
+   <a href={`tel:${business.tel}`} class="btn btn-book-call">
+   Call / Text {business.phone}
+   </a>
+  </div>
+  </div>
+ </div>
+
+ </div>
+ </div>
+</section>
+
+<style>
+.booking-cta-body {
+ padding: 32px 28px 28px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 16px;
+ text-align: center;
+}
+.booking-steps {
+ list-style: none;
+ margin: 0 0 8px;
+ padding: 0;
+ display: flex;
+ flex-direction: column;
+ gap: 12px;
+ width: 100%;
+ text-align: left;
+}
+.booking-steps li {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ font-size: 0.95rem;
+ font-weight: 500;
+ color: var(--navy);
+}
+.step-num {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ width: 28px;
+ height: 28px;
+ border-radius: 50%;
+ background: var(--orange);
+ color: var(--white);
+ font-size: 0.78rem;
+ font-weight: 800;
+ flex-shrink: 0;
+}
+.btn-book-cta {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ width: 100%;
+ padding: 16px 24px;
+ background: var(--orange);
+ color: var(--white);
+ font-size: 1.05rem;
+ font-weight: 800;
+ border-radius: var(--radius);
+ text-decoration: none;
+ box-shadow: 0 8px 24px rgba(200, 146, 42, 0.32);
+ transition: filter 150ms, transform 150ms;
+}
+.btn-book-cta:hover {
+ filter: brightness(1.08);
+ transform: translateY(-1px);
+}
+.booking-cta-note {
+ font-size: 0.78rem;
+ color: var(--text-muted, #64748b);
+ margin: 0;
+}
+.booking-cta-divider {
+ font-size: 0.78rem;
+ font-weight: 700;
+ color: var(--text-muted, #64748b);
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+}
+.btn-book-call {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ width: 100%;
+ padding: 13px 24px;
+ background: transparent;
+ color: var(--navy);
+ font-size: 0.95rem;
+ font-weight: 700;
+ border-radius: var(--radius);
+ border: 2px solid var(--navy);
+ text-decoration: none;
+ transition: background 150ms, color 150ms;
+}
+.btn-book-call:hover {
+ background: var(--navy);
+ color: var(--white);
+}
+</style>

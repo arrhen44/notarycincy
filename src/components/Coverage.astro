@@ -1,0 +1,48 @@
+---
+import { business, locations } from '../data/site';
+---
+
+<section class="coverage" id="coverage" aria-labelledby="coverage-heading">
+ <div class="container">
+ <span class="section-label">Service Area</span>
+ <h2 class="section-heading reveal" style="--index:0" id="coverage-heading">Serving 9 counties across two metros</h2>
+ <p class="section-sub reveal" style="--index:1">We cover greater Cincinnati and the Dayton metro including Northern Kentucky counties across the river.</p>
+
+ <div class="coverage-grid reveal" style="--index:2">
+
+ <div class="coverage-col">
+  <p class="coverage-col-title">Cincinnati Metro</p>
+  <ul class="county-list" role="list">
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Hamilton County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Warren County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Butler County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Clermont County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Campbell County <small style="color:var(--text-muted);font-size:.75rem">KY</small></li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Kenton County <small style="color:var(--text-muted);font-size:.75rem">KY</small></li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Boone County <small style="color:var(--text-muted);font-size:.75rem">KY</small></li>
+  </ul>
+ </div>
+
+ <div class="coverage-col">
+  <p class="coverage-col-title">Dayton Area</p>
+  <ul class="county-list" role="list">
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Montgomery County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Greene County</li>
+  <li><span class="county-check" aria-hidden="true">&#10003;</span>Warren County</li>
+  </ul>
+ </div>
+
+ </div>
+
+ <p class="coverage-note reveal" style="--index:3">
+ <strong>Can't find your county?</strong> Call us we regularly go beyond this list.
+ <a href={`tel:${business.tel}`} style="color:var(--orange);font-weight:700;">{business.phone}</a>
+ </p>
+
+ <div class="location-link-grid" aria-label="City service pages">
+ {locations.map((location) => (
+  <a href={`/locations/${location.slug}`}>{location.name}</a>
+ ))}
+ </div>
+ </div>
+</section>

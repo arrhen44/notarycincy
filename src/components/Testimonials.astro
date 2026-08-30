@@ -1,0 +1,50 @@
+---
+const testimonials = [
+ {
+ quote: "We needed a last-minute closing on a Friday afternoon and Notary Cincy made it happen. Showed up to our office in Blue Ash within two hours. The signers were impressed honestly made us look good.",
+ name: "Rachel T.",
+ role: "Loan Officer · Kenwood Area",
+ },
+ {
+ quote: "My dad is in a memory care facility in Centerville and needed a power of attorney signed. Notary Cincy drove out to him directly. Patient, professional, and made a stressful situation so much easier for our family.",
+ name: "David M.",
+ role: "Centerville, Dayton Area",
+ },
+ {
+ quote: "We use them exclusively for all our signings now. Reliable, shows up on time every time, and our clients appreciate not having to drive to a title office. Worth every penny.",
+ name: "Marcus L.",
+ role: "Real Estate Broker · Hyde Park",
+ },
+];
+---
+
+<section class="testimonials" aria-labelledby="testimonials-heading">
+ <div class="container">
+
+ <header class="testimonials-header">
+ <span class="section-label">Client Feedback</span>
+ <h2 class="section-heading reveal" style="--index:0" id="testimonials-heading">Trusted across both metros</h2>
+ </header>
+
+ <div class="testimonials-grid" role="list">
+ {testimonials.map((t, i) => (
+  <article class="testimonial-card reveal" style={`--index:${i + 1}`} role="listitem">
+  <div class="testimonial-stars" aria-label="5 out of 5 stars">
+  {Array.from({ length: 5 }).map(() => (
+   <svg class="star" viewBox="0 0 16 16" aria-hidden="true">
+   <path d="M8 .5l1.96 4 4.4.64-3.18 3.1.75 4.36L8 10.51l-3.93 2.09.75-4.36L1.64 5.14 6.04 4.5z"/>
+   </svg>
+  ))}
+  </div>
+  <p class="testimonial-quote">&ldquo;{t.quote}&rdquo;</p>
+  <div class="testimonial-divider"></div>
+  <div class="testimonial-author">
+  <span class="author-name">{t.name}</span>
+  <span class="author-meta">{t.role}</span>
+  </div>
+  </article>
+ ))}
+ </div>
+
+ </div>
+</section>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Notary Cincy">
+  <rect width="64" height="64" rx="12" fill="#0c1a2e"/>
+  <rect x="3" y="3" width="58" height="58" rx="10" fill="none" stroke="#c8922a" stroke-width="3"/>
+  <text x="32" y="45" fill="#c8922a" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" text-anchor="middle">N</text>
+</svg>

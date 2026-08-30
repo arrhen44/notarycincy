@@ -1,0 +1,19 @@
+---
+import { blogPosts } from '../data/site';
+---
+
+<section class="blog-preview" aria-labelledby="blog-heading">
+ <div class="container">
+ <span class="section-label">Notary Guides</span>
+ <h2 class="section-heading" id="blog-heading">Answers before the appointment.</h2>
+ <p class="section-sub">Short Cincinnati notary guides for IDs, hospitals, POA documents, loan signings, titles, apostilles, and urgent visits.</p>
+
+ <div class="blog-list">
+ {blogPosts.slice(0, 6).map((post) => (
+  <a href={`/blog/${post.slug}`}>{post.title}</a>
+ ))}
+ </div>
+
+ <a class="blog-all" href="/blog">View all guides</a>
+ </div>
+</section>

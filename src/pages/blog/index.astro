@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import StickyMobileCTA from '../../components/StickyMobileCTA.astro';
+import { blogPosts, business } from '../../data/site';
+---
+
+<Layout
+ title="Cincinnati Notary Guides | Notary Cincy"
+ description="Practical Cincinnati notary guides for IDs, mobile appointments, POA documents, hospital visits, loan signings, titles, apostilles, and more."
+ canonical={`${business.url}/blog`}
+>
+ <Nav />
+ <main>
+ <section class="subpage-hero">
+ <div class="container">
+  <span class="section-label">Notary Guides</span>
+  <h1>Cincinnati notary answers.</h1>
+  <p>Clear, practical notes for common mobile notary questions before you book.</p>
+ </div>
+ </section>
+ <section class="content-section">
+ <div class="container link-grid">
+  {blogPosts.map((post) => (
+  <a href={`/blog/${post.slug}`}>
+  <strong>{post.title}</strong>
+  <span>Read the guide</span>
+  </a>
+  ))}
+ </div>
+ </section>
+ </main>
+ <Footer />
+ <StickyMobileCTA />
+</Layout>

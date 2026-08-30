@@ -1,0 +1,238 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import StickyMobileCTA from '../../components/StickyMobileCTA.astro';
+import { blogHowToGuides, blogPostContent, blogPosts, blogRelatedLinks, business } from '../../data/site';
+
+export function getStaticPaths() {
+ return blogPosts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const canonical = `${business.url}/blog/${post.slug}`;
+const description = `${post.title} Practical guidance from a Cincinnati mobile notary. Call or text Notary Cincy for appointment availability.`;
+const howToSteps = blogHowToGuides[post.slug] ?? [];
+const relatedLinks = blogRelatedLinks[post.slug] ?? [];
+const content = blogPostContent[post.slug];
+
+const blogSchema = {
+ '@context': 'https://schema.org',
+ '@type': ['Article', 'BlogPosting'],
+ headline: post.title,
+ description,
+ url: canonical,
+ author: { '@type': 'Organization', name: business.name },
+ publisher: { '@type': 'Organization', name: business.name, url: business.url },
+ mainEntityOfPage: canonical,
+};
+
+const howToSchema = howToSteps.length > 0 ? {
+ '@context': 'https://schema.org',
+ '@type': 'HowTo',
+ name: post.title,
+ description,
+ step: howToSteps.map((step, index) => ({
+  '@type': 'HowToStep',
+  position: index + 1,
+  text: step,
+ })),
+} : null;
+
+const faqSchema = content?.faqs?.length ? {
+ '@context': 'https://schema.org',
+ '@type': 'FAQPage',
+ mainEntity: content.faqs.map((faq) => ({
+  '@type': 'Question',
+  name: faq.question,
+  acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+ })),
+} : null;
+
+const schemas = [blogSchema, howToSchema, faqSchema].filter(Boolean);
+const schema = schemas.length === 1 ? schemas[0] : schemas;
+---
+
+<Layout
+ title={`${post.title} | Notary Cincy`}
+ description={description}
+ canonical={canonical}
+ schema={schema}
+>
+ <Nav />
+ <main>
+  <article class="article-page">
+   <div class="container article-inner">
+    <a class="back-link" href="/blog">Back to guides</a>
+
+    <h1>{post.title}</h1>
+
+    {content ? (
+     <p class="article-short-answer">{content.shortAnswer}</p>
+    ) : (
+     <p class="article-lede">
+      Notary requirements depend on the document, signer, ID, and receiving agency. Use this as a practical
+      starting point, then call or text before the appointment if timing is urgent.
+     </p>
+    )}
+
+    {howToSteps.length > 0 && (
+     <>
+      <h2>Steps</h2>
+      <ol class="how-to-steps">
+       {howToSteps.map((step) => (
+        <li>{step}</li>
+       ))}
+      </ol>
+     </>
+    )}
+
+    <div class="article-cta article-cta--mid">
+     <strong>Ready to schedule?</strong>
+     <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+     <a class="btn btn-outline" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>
+    </div>
+
+    {content?.faqs?.length && (
+     <>
+      <h2>Frequently asked questions</h2>
+      <dl class="faq-list">
+       {content.faqs.map((faq) => (
+        <>
+         <dt>{faq.question}</dt>
+         <dd>{faq.answer}</dd>
+        </>
+       ))}
+      </dl>
+     </>
+    )}
+
+    {relatedLinks.length > 0 && (
+     <>
+      <h2>Related services</h2>
+      <ul class="related-services" role="list">
+       {relatedLinks.map((link) => (
+        <li><a href={link.href}>{link.label}</a></li>
+       ))}
+      </ul>
+     </>
+    )}
+
+    <div class="article-cta article-cta--bottom">
+     <strong>Need this handled today?</strong>
+     <p>Call or text and we will confirm availability for your location and document type.</p>
+     <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+    </div>
+   </div>
+  </article>
+ </main>
+ <Footer />
+ <StickyMobileCTA />
+</Layout>
+
+<style>
+ .article-short-answer {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  font-weight: 500;
+  border-left: 4px solid var(--orange, #e87c2a);
+  padding: 1rem 1.25rem;
+  background: rgba(232, 124, 42, 0.06);
+  border-radius: 0 6px 6px 0;
+  margin: 1.5rem 0 2rem;
+ }
+
+ .how-to-steps {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+ }
+
+ .how-to-steps li {
+  line-height: 1.6;
+ }
+
+ .article-cta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin: 2.5rem 0;
+ }
+
+ .article-cta strong {
+  flex: 1;
+  min-width: 160px;
+  font-size: 1rem;
+ }
+
+ .article-cta--mid {
+  background: var(--orange, #e87c2a);
+  color: #fff;
+ }
+
+ .article-cta--mid .btn-primary {
+  background: #fff;
+  color: var(--orange, #e87c2a);
+ }
+
+ .article-cta--mid .btn-outline {
+  border-color: #fff;
+  color: #fff;
+ }
+
+ .article-cta--mid .btn-outline:hover {
+  background: rgba(255,255,255,0.15);
+ }
+
+ .article-cta--bottom {
+  background: var(--navy, #1a2744);
+  color: #fff;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+ }
+
+ .article-cta--bottom p {
+  margin: 0;
+  opacity: 0.85;
+ }
+
+ .faq-list {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+ }
+
+ .faq-list dt {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--navy, #1a2744);
+  margin-bottom: 0.35rem;
+ }
+
+ .faq-list dd {
+  margin: 0;
+  line-height: 1.7;
+ }
+
+ .related-services {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  margin-bottom: 2rem;
+ }
+
+ .related-services a {
+  color: var(--orange, #e87c2a);
+  font-weight: 700;
+ }
+
+ .related-services a:hover {
+  text-decoration: underline;
+ }
+</style>

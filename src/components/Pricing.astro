@@ -1,0 +1,33 @@
+---
+import { business, prices } from '../data/site';
+---
+
+<section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+ <div class="container">
+ <span class="section-label">Clear Pricing</span>
+ <h2 class="section-heading" id="pricing-heading">Simple notary pricing before you book.</h2>
+ <p class="section-sub">Choose the service that fits your appointment. Final scope is confirmed before arrival.</p>
+
+ <div class="pricing-grid" role="list">
+ {prices.map((item) => (
+  <article class="pricing-card" role="listitem">
+  <h3>{item.name}</h3>
+  <p class="pricing-price">{item.price}</p>
+  <p>{item.detail}</p>
+  <a class="pricing-link" href={business.bookingUrl} target="_blank" rel="noopener">Book this service</a>
+  </article>
+ ))}
+ </div>
+
+ <aside class="pricing-note" aria-label="Shipping and postage policy">
+ <span class="pricing-note-label">📬 Shipping &amp; Postage</span>
+ <p>
+  If your documents need to be mailed after notarization, clients are responsible for
+  their own shipping labels and postage. We'll walk you through how to have everything
+  ready before the appointment. Prefer to hand it off?
+  <strong>We can ship your documents for an additional $30.</strong>
+ </p>
+ </aside>
+
+ </div>
+</section>

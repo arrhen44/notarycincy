@@ -1,0 +1,96 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import StickyMobileCTA from '../../components/StickyMobileCTA.astro';
+import { business, locations, servicePages } from '../../data/site';
+
+export function getStaticPaths() {
+ return locations.map((location) => ({ params: { slug: location.slug }, props: { location } }));
+}
+
+const { location } = Astro.props;
+const title = `Mobile Notary ${location.name} | Notary Cincy`;
+const description = `Mobile notary appointments in ${location.name} for POA documents, hospital visits, loan signings, titles, affidavits, and urgent notary needs.`;
+const canonical = `${business.url}/locations/${location.slug}`;
+const locationSchema = {
+ '@context': 'https://schema.org',
+ '@type': 'Service',
+ name: `Mobile Notary in ${location.name}`,
+ description,
+ provider: {
+ '@type': 'LocalBusiness',
+ name: business.name,
+ telephone: business.phone,
+ url: business.url,
+ address: {
+ '@type': 'PostalAddress',
+ streetAddress: business.addressLine1,
+ addressLocality: business.city,
+ addressRegion: business.state,
+ postalCode: business.postalCode,
+ addressCountry: 'US',
+ },
+ },
+ areaServed: location.name,
+ url: canonical,
+};
+---
+
+<Layout title={title} description={description} canonical={canonical} schema={locationSchema}>
+ <Nav />
+ <main>
+ <section class="subpage-hero">
+ <div class="container subpage-grid">
+  <div>
+  <span class="section-label">Service Area</span>
+  <h1>Mobile Notary in {location.name}</h1>
+  <p>{description}</p>
+  <div class="subpage-actions">
+  <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call {business.phone}</a>
+  <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Text now</a>
+  </div>
+  </div>
+  <aside class="subpage-card">
+  <strong>We come to you</strong>
+  <p>Appointments can be arranged at homes, offices, care facilities, hospitals, and closing locations.</p>
+  <a href="/#pricing">View pricing</a>
+  </aside>
+ </div>
+ </section>
+
+ <section class="content-section">
+ <div class="container">
+  <h2>Notary services available in {location.name}</h2>
+  <div class="link-grid">
+  {servicePages.map((service) => (
+  <a href={`/${service.slug}`}>
+   <strong>{service.title}</strong>
+   <span>{service.description}</span>
+  </a>
+  ))}
+  </div>
+  <p class="location-more">
+  Looking for something more specific? <a href="/services">Browse all notary services</a> or read our
+  <a href="/blog">notary guides</a> before you book.
+  </p>
+ </div>
+ </section>
+ </main>
+ <Footer />
+ <StickyMobileCTA />
+</Layout>
+
+<style>
+ .location-more {
+ margin-top: 28px;
+ color: var(--text-light);
+ }
+ .location-more a {
+ color: var(--orange);
+ font-weight: 700;
+ }
+ .location-more a:hover {
+ text-decoration: underline;
+ }
+</style>

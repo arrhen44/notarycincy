@@ -1,0 +1,193 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import StickyMobileCTA from '../components/StickyMobileCTA.astro';
+import { business } from '../data/site';
+---
+
+<Layout
+  title="Appointment Confirmed | Notary Cincy"
+  description="Your notary appointment request has been received. Notary Cincy will confirm within 15 minutes."
+  canonical="https://notarycincy.com/thank-you"
+>
+  <Nav />
+
+  <main class="ty-main">
+    <div class="ty-container">
+      <div class="ty-icon" aria-hidden="true">✓</div>
+      <h1 class="ty-heading">You're booked!</h1>
+      <p class="ty-sub">We'll confirm your appointment within 15 minutes. Check your email for the Calendly confirmation.</p>
+
+      <div class="ty-next">
+        <h2 class="ty-next-heading">What happens next</h2>
+        <ol class="ty-steps">
+          <li>
+            <span class="ty-step-num">1</span>
+            <div>
+              <strong>Watch for a confirmation text or call</strong>
+              <p>We'll reach out to confirm details and answer any questions.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ty-step-num">2</span>
+            <div>
+              <strong>Gather your documents and ID</strong>
+              <p>Have the unsigned document and a valid government-issued photo ID ready for each signer.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ty-step-num">3</span>
+            <div>
+              <strong>We come to you</strong>
+              <p>Your notary will arrive at the scheduled time and location.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="ty-actions">
+        <a href={`tel:${business.tel}`} class="btn-ty-call">
+          Call / Text {business.phone}
+        </a>
+        <a href="/" class="btn-ty-home">Back to home</a>
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+  <StickyMobileCTA />
+</Layout>
+
+<style>
+.ty-main {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  background: var(--off-white, #f8f7f4);
+}
+.ty-container {
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+}
+.ty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 24px;
+}
+.ty-heading {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  color: var(--navy);
+  margin: 0 0 12px;
+}
+.ty-sub {
+  font-size: 1.05rem;
+  color: var(--text-muted, #64748b);
+  margin: 0 0 40px;
+  line-height: 1.6;
+}
+.ty-next {
+  background: var(--white);
+  border: 1px solid rgba(200, 146, 42, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 28px 28px 24px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+.ty-next-heading {
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin: 0 0 20px;
+}
+.ty-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.ty-steps li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.ty-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-top: 2px;
+}
+.ty-steps li strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.ty-steps li p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted, #64748b);
+  line-height: 1.5;
+}
+.ty-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.btn-ty-call {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 24px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 800;
+  border-radius: var(--radius);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(200, 146, 42, 0.28);
+  transition: filter 150ms;
+}
+.btn-ty-call:hover { filter: brightness(1.08); }
+.btn-ty-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 24px;
+  background: transparent;
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: var(--radius);
+  border: 2px solid var(--navy);
+  text-decoration: none;
+  transition: background 150ms, color 150ms;
+}
+.btn-ty-home:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+</style>

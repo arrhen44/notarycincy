@@ -1,0 +1,72 @@
+---
+import { business } from '../data/site';
+---
+
+<section class="calendly-section" id="book" aria-labelledby="calendly-heading">
+  <div class="container">
+    <div class="calendly-section-header reveal" style="--index:0">
+      <span class="section-label">Book Online</span>
+      <h2 id="calendly-heading">Schedule your appointment</h2>
+      <p class="calendly-section-sub">Pick a date and time that works for you — we confirm within 15 minutes.</p>
+    </div>
+    <div class="calendly-widget-wrap reveal" style="--index:1">
+      <div
+        class="calendly-inline-widget"
+        data-url={`${business.bookingUrl}?hide_event_type_details=0&hide_gdpr_banner=1&primary_color=c8922a`}
+      ></div>
+    </div>
+  </div>
+</section>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<script>
+  window.addEventListener('message', function (e) {
+    if (e.origin === 'https://calendly.com' && e.data?.event === 'calendly.event_scheduled') {
+      window.location.href = '/thank-you';
+    }
+  });
+</script>
+
+<style>
+.calendly-section {
+  padding: var(--space-section) 0;
+  background: var(--off-white, #f8f7f4);
+}
+
+.calendly-section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.calendly-section-header h2 {
+  margin: 8px 0 12px;
+}
+
+.calendly-section-sub {
+  font-size: 1.05rem;
+  color: var(--text-muted, #64748b);
+  margin: 0;
+  max-width: 480px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
+
+.calendly-widget-wrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.08);
+  background: var(--white);
+}
+
+.calendly-inline-widget {
+  min-width: 320px;
+  height: 700px;
+}
+
+@media (max-width: 600px) {
+  .calendly-inline-widget {
+    height: 800px;
+  }
+}
+</style>

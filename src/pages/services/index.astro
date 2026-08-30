@@ -1,0 +1,160 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import StickyMobileCTA from '../../components/StickyMobileCTA.astro';
+import { business } from '../../data/site';
+import { allServices, getServicesByCategory, serviceCategories } from '../../data/services';
+
+const title = 'Notary Services Cincinnati, Dayton & NKY | Notary Cincy';
+const description = `Browse all ${allServices.length} Notary Cincy mobile notary, loan signing & apostille services across Cincinnati, Dayton & Northern Kentucky. Call/text ${business.phone}.`;
+const canonical = `${business.url}/services`;
+
+const breadcrumbSchema = {
+ '@context': 'https://schema.org',
+ '@type': 'BreadcrumbList',
+ itemListElement: [
+ { '@type': 'ListItem', position: 1, name: 'Home', item: business.url },
+ { '@type': 'ListItem', position: 2, name: 'Services', item: canonical },
+ ],
+};
+
+const collectionSchema = {
+ '@context': 'https://schema.org',
+ '@type': 'CollectionPage',
+ name: 'Notary Cincy Services',
+ description,
+ url: canonical,
+ hasPart: allServices.map((service) => ({
+ '@type': 'Service',
+ name: service.name,
+ url: `${business.url}/services/${service.slug}`,
+ })),
+};
+---
+
+<Layout title={title} description={description} canonical={canonical} schema={[breadcrumbSchema, collectionSchema]}>
+ <Nav />
+ <main>
+ <section class="subpage-hero">
+ <div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+  <li><a href="/">Home</a></li>
+  <li aria-current="page">Services</li>
+  </ol>
+  </nav>
+  <div class="subpage-grid">
+  <div>
+  <span class="section-label">All Services</span>
+  <h1>Every notary service. One call.</h1>
+  <p>
+   Mobile notary, loan signing, estate documents, apostille coordination, and urgent appointments 
+   serving Cincinnati, Dayton, and Northern Kentucky at homes, offices, hospitals, and beyond.
+  </p>
+  <div class="subpage-actions">
+   <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+   <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Check availability</a>
+  </div>
+  </div>
+  <aside class="subpage-card">
+  <strong>{allServices.length} services, fully mobile</strong>
+  <p>Not sure which service fits? Call or text with your document and location we will point you to the right appointment.</p>
+  <a href="/#pricing">View pricing</a>
+  </aside>
+  </div>
+ </div>
+ </section>
+
+ {serviceCategories.map((category) => {
+ const services = getServicesByCategory(category.slug);
+ return (
+  <section class="hub-category" aria-labelledby={`cat-${category.slug}`}>
+  <div class="container">
+  <h2 id={`cat-${category.slug}`}>{category.name}</h2>
+  <p class="hub-category-desc">{category.description}</p>
+  <div class="link-grid">
+   {services.map((service) => (
+   <a href={`/services/${service.slug}`}>
+   <strong>{service.name}</strong>
+   <span>{service.heroLede}</span>
+   </a>
+   ))}
+  </div>
+  </div>
+  </section>
+ );
+ })}
+
+ <section class="hub-final-cta">
+ <div class="container">
+  <h2>Fast, professional, and at your door</h2>
+  <p>Call or text {business.phone} to schedule a mobile notary appointment anywhere in the Cincinnati, Dayton, or Northern Kentucky area.</p>
+  <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+ </div>
+ </section>
+ </main>
+ <Footer />
+ <StickyMobileCTA />
+</Layout>
+
+<style>
+ .breadcrumbs {
+ margin-bottom: 28px;
+ font-size: 0.85rem;
+ }
+ .breadcrumbs ol {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 6px;
+ list-style: none;
+ padding: 0;
+ color: var(--text-muted);
+ }
+ .breadcrumbs li + li::before {
+ content: '/';
+ margin-right: 6px;
+ color: var(--gray-400);
+ }
+ .breadcrumbs a {
+ color: var(--text-light);
+ font-weight: 600;
+ }
+ .breadcrumbs a:hover {
+ color: var(--orange);
+ }
+
+ .hub-category {
+ padding: 48px 0;
+ }
+ .hub-category:nth-of-type(even) {
+ background: var(--off-white);
+ border-block: 1px solid var(--gray-200);
+ }
+ .hub-category h2 {
+ color: var(--navy);
+ font-size: clamp(1.3rem, 3vw, 1.6rem);
+ margin-bottom: 6px;
+ }
+ .hub-category-desc {
+ color: var(--text-light);
+ margin-bottom: 22px;
+ max-width: 720px;
+ }
+
+ .hub-final-cta {
+ background: var(--navy);
+ color: var(--white);
+ padding: 64px 0;
+ text-align: center;
+ }
+ .hub-final-cta h2 {
+ font-size: clamp(1.5rem, 4vw, 2.1rem);
+ margin-bottom: 12px;
+ }
+ .hub-final-cta p {
+ color: rgba(255, 255, 255, 0.78);
+ max-width: 560px;
+ margin: 0 auto 26px;
+ }
+</style>
