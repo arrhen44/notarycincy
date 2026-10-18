@@ -7,7 +7,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Apostille Services Cincinnati & Ohio | Notary Cincy',
  metaDescription:
- 'Apostille coordination for documents used abroad notarization, Ohio Secretary of State routing & guidance. Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Apostille coordination for documents used abroad notarization, Ohio Secretary of State routing & guidance. Cincinnati, Dayton & NKY.',
  heroLede:
  'Documents headed overseas need an apostille and the path runs through correct notarization first. We coordinate the whole sequence so nothing bounces.',
  need: [
@@ -17,7 +17,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'Identify the document and destination country',
-  text: 'Call or text (513) 437-1915 the document type and country determine the entire path.',
+  text: 'Contact us the document type and country determine the entire path.',
  },
  {
   title: 'Notarize or certify correctly',
@@ -89,7 +89,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Mobile Apostille Courier Service | Notary Cincy',
  metaDescription:
- 'Door-to-door apostille handling we collect, notarize, route to the Secretary of State & return your documents. Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Door-to-door apostille handling we collect, notarize, route to the Secretary of State & return your documents. Cincinnati, Dayton & NKY.',
  heroLede:
  'The full-service version of apostille help: we come to you, handle the notarization, manage the submission, and get the apostilled document back in your hands.',
  need: [
@@ -99,7 +99,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'We come collect and notarize',
-  text: 'A mobile visit handles any required notarization and document review at your home or office. Call or text (513) 437-1915.',
+  text: 'A mobile visit handles any required notarization and document review at your home or office. Contact us.',
  },
  {
   title: 'Submission prepared and routed',
@@ -170,7 +170,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Document Authentication Services | Notary Cincy',
  metaDescription:
- 'Authentication & embassy legalization coordination for non-Hague countries, plus certification chains. Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'Authentication & embassy legalization coordination for non-Hague countries, plus certification chains. Cincinnati, Dayton & NKY.',
  heroLede:
  'For countries that do not accept apostilles, documents need the longer road: authentication and embassy legalization. We help you walk it in the right order.',
  need: [
@@ -180,7 +180,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'Map the requirements',
-  text: 'Call or text (513) 437-1915 with the document and destination we identify whether you need an apostille, authentication chain, or embassy legalization.',
+  text: 'Contact us with the document and destination we identify whether you need an apostille, authentication chain, or embassy legalization.',
  },
  {
   title: 'Notarize to chain standards',
@@ -251,7 +251,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Document Witness Coordination | Notary Cincy',
  metaDescription:
- 'Need witnesses for your will, POA or deed signing? We coordinate qualified witnesses for document executions in Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Need witnesses for your will, POA or deed signing? We coordinate qualified witnesses for document executions in Cincinnati, Dayton & NKY.',
  heroLede:
  'Your document needs two witnesses and you have zero. We coordinate qualified, disinterested witnesses so your signing actually happens.',
  need: [
@@ -261,7 +261,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us the document and the gap',
-  text: 'Call or text (513) 437-1915 with the document type and how many witnesses you are short.',
+  text: 'Contact us with the document type and how many witnesses you are short.',
  },
  {
   title: 'We review disqualification rules',
@@ -316,7 +316,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  {
   question: 'How much notice do you need to arrange witnesses?',
   answer:
-  'As much as you can give a few days is comfortable, same-day is sometimes possible when availability allows. Urgent hospital situations should call (513) 437-1915 immediately and we will tell you what is feasible.',
+  'As much as you can give a few days is comfortable, same-day is sometimes possible when availability allows. Urgent hospital situations should contact us immediately and we will tell you what is feasible.',
  },
  {
   question: 'What do the witnesses actually do?',
@@ -333,7 +333,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Document Printing for Signings | Notary Cincy',
  metaDescription:
- 'No printer? We print your documents loan packages, legal docs & forms and bring them to the signing. Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'No printer? We print your documents loan packages, legal docs & forms and bring them to the signing. Cincinnati, Dayton & NKY.',
  heroLede:
  'The document is in your email and your printer is out of ink or out of existence. We print signing-ready documents and bring them to the appointment.',
  need: [
@@ -343,7 +343,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'Send the document securely',
-  text: 'Email or transfer the PDF when booking. Call or text (513) 437-1915 to arrange the handoff.',
+  text: 'Email or transfer the PDF when booking. Contact us to arrange the handoff.',
  },
  {
   title: 'We print to spec',
@@ -415,7 +415,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Loan Scanback Coordination | Notary Cincy',
  metaDescription:
- 'Same-day scanbacks after signings critical pages returned to title & escrow before funding cutoffs. Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'Same-day scanbacks after signings critical pages returned to title & escrow before funding cutoffs. Cincinnati, Dayton & NKY.',
  heroLede:
  'Funding does not wait for overnight mail. We scan and return executed documents same-day, so title companies and lenders can review before the cutoff.',
  need: [
@@ -495,7 +495,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Document Shipping Assistance | Notary Cincy',
  metaDescription:
- 'After notarization, we help your documents ship labels, drop-off & tracking for title companies, courts & overseas recipients. (513) 437-1915.',
+ 'After notarization, we help your documents ship labels, drop-off & tracking for title companies, courts & overseas recipients.',
  heroLede:
  'The notarization is done now the document has to get somewhere. We help with packaging, drop-off, and tracking so signed originals arrive where they must.',
  need: [
@@ -505,7 +505,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us the destination at booking',
-  text: 'Call or text (513) 437-1915 with where the documents go after signing and any deadline at the receiving end.',
+  text: 'Contact us with where the documents go after signing and any deadline at the receiving end.',
  },
  {
   title: 'Label and postage arranged',
@@ -576,7 +576,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  category: 'apostille-logistics',
  seoTitle: 'Remote Signing Coordination | Notary Cincy',
  metaDescription:
- 'Coordinating signings for out-of-state parties, split-location documents & remote stakeholders local execution in Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Coordinating signings for out-of-state parties, split-location documents & remote stakeholders local execution in Cincinnati, Dayton & NKY.',
  heroLede:
  'The signer is here; everyone else is somewhere else. We coordinate signings with out-of-state attorneys, lenders, and family local execution, remote stakeholders.',
  need: [
@@ -586,7 +586,7 @@ export const apostilleLogisticsServices: ServicePage[] = [
  steps: [
  {
   title: 'The remote party contacts us',
-  text: 'Attorney, lender, family member call or text (513) 437-1915 from anywhere with the local signer’s situation.',
+  text: 'Attorney, lender, family member contact us from anywhere with the local signer’s situation.',
  },
  {
   title: 'Documents and instructions received',

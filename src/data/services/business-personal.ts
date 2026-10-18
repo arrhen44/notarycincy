@@ -7,7 +7,7 @@ export const businessPersonalServices: ServicePage[] = [
  category: 'business-personal',
  seoTitle: 'Vehicle Title Notary Ohio & KY | Notary Cincy',
  metaDescription:
- 'Ohio & Kentucky vehicle title notarization we meet buyer & seller anywhere in Cincinnati, Dayton & NKY. Don’t sign early! Call/text (513) 437-1915.',
+ 'Ohio & Kentucky vehicle title notarization we meet buyer & seller anywhere in Cincinnati, Dayton & NKY. Don’t sign early! Call/contact us.',
  heroLede:
  'Selling or buying a car? Ohio titles must be notarized and signing before the notary arrives is the #1 mistake. We meet both parties and do it right.',
  need: [
@@ -21,7 +21,7 @@ export const businessPersonalServices: ServicePage[] = [
  },
  {
   title: 'Arrange the meetup',
-  text: 'Call or text (513) 437-1915 with the sale location and time driveways, bank lots, and workplaces all work.',
+  text: 'Contact us with the sale location and time driveways, bank lots, and workplaces all work.',
  },
  {
   title: 'IDs verified, title signed',
@@ -73,7 +73,7 @@ export const businessPersonalServices: ServicePage[] = [
  {
   question: 'Can you meet us on a Saturday for a car sale?',
   answer:
-  'Weekend title signings are one of our most common appointments, offered when available. Book by Friday for the best window call or text (513) 437-1915.',
+  'Weekend title signings are one of our most common appointments, offered when available. Book by Friday for the best window contact us.',
  },
  {
   question: 'The owner died and we need to transfer the car. Can you help?',
@@ -90,7 +90,7 @@ export const businessPersonalServices: ServicePage[] = [
  category: 'business-personal',
  seoTitle: 'Bill of Sale Notary Cincinnati & Dayton | Notary Cincy',
  metaDescription:
- 'Notarized bills of sale for vehicles, boats, equipment & private sales we meet both parties in Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'Notarized bills of sale for vehicles, boats, equipment & private sales we meet both parties in Cincinnati, Dayton & NKY.',
  heroLede:
  'A notarized bill of sale protects both sides of a private deal. We meet buyer and seller at the point of sale and make the paperwork solid.',
  need: [
@@ -104,7 +104,7 @@ export const businessPersonalServices: ServicePage[] = [
  },
  {
   title: 'Schedule at the exchange point',
-  text: 'Call or text (513) 437-1915 we meet both parties where the item and money change hands.',
+  text: 'Contact us we meet both parties where the item and money change hands.',
  },
  {
   title: 'Both parties sign before the notary',
@@ -173,7 +173,7 @@ export const businessPersonalServices: ServicePage[] = [
  category: 'business-personal',
  seoTitle: 'School & Student Form Notary | Notary Cincy',
  metaDescription:
- 'Notarization for school enrollment, residency affidavits, sports & travel consent forms fast mobile visits in Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Notarization for school enrollment, residency affidavits, sports & travel consent forms fast mobile visits in Cincinnati, Dayton & NKY.',
  heroLede:
  'Enrollment affidavits, residency forms, sports waivers, field trip and travel consents school paperwork notarized fast, before the deadline the school gave you.',
  need: [
@@ -187,7 +187,7 @@ export const businessPersonalServices: ServicePage[] = [
  },
  {
   title: 'Book around school and work',
-  text: 'Call or text (513) 437-1915 after-school, evening, and weekend slots available when the schedule permits.',
+  text: 'Contact us after-school, evening, and weekend slots available when the schedule permits.',
  },
  {
   title: 'Parents/guardians sign with ID',
@@ -244,7 +244,7 @@ export const businessPersonalServices: ServicePage[] = [
  {
   question: 'Can you come the same day? The form is due tomorrow.',
   answer:
-  'Often, when availability allows school form visits are short and easy to fit in. Call or text (513) 437-1915 as soon as you find the deadline.',
+  'Often, when availability allows school form visits are short and easy to fit in. Contact us as soon as you find the deadline.',
  },
  ],
  related: ['general-notarization', 'affidavit-notary', 'same-day-notary', 'home-visit-notary'],
@@ -256,7 +256,7 @@ export const businessPersonalServices: ServicePage[] = [
  category: 'business-personal',
  seoTitle: 'Business Contract Notarization | Notary Cincy',
  metaDescription:
- 'Contracts, agreements & corporate documents notarized at your business Cincinnati, Dayton & Northern Kentucky. Multi-signer visits. (513) 437-1915.',
+ 'Contracts, agreements & corporate documents notarized at your business Cincinnati, Dayton & Northern Kentucky. Multi-signer visits.',
  heroLede:
  'Partnership agreements, vendor contracts, corporate resolutions business documents notarized at your office, with multi-signer sessions handled cleanly.',
  need: [
@@ -266,7 +266,7 @@ export const businessPersonalServices: ServicePage[] = [
  steps: [
  {
   title: 'Send the document rundown',
-  text: 'Call or text (513) 437-1915 with the agreement type, number of signers and counterparts, and your office location.',
+  text: 'Contact us with the agreement type, number of signers and counterparts, and your office location.',
  },
  {
   title: 'Capacity and witnesses confirmed',
@@ -327,7 +327,7 @@ export const businessPersonalServices: ServicePage[] = [
  {
   question: 'Do you do recurring visits for businesses with regular needs?',
   answer:
-  'Yes, schedule permitting. Offices with steady notarization volume can text (513) 437-1915 to set up an ongoing arrangement.',
+  'Yes, schedule permitting. Offices with steady notarization volume can contact us to set up an ongoing arrangement.',
  },
  ],
  related: ['office-visit-notary', 'legal-document-notary', 'acknowledgment-notary', 'i-9-verification'],
@@ -339,7 +339,7 @@ export const businessPersonalServices: ServicePage[] = [
  category: 'business-personal',
  seoTitle: 'I-9 Verification Agent Cincinnati Area | Notary Cincy',
  metaDescription:
- 'Authorized representative I-9 verification for remote employees in Cincinnati, Dayton & NKY. Section 2 completed per employer instructions. (513) 437-1915.',
+ 'Authorized representative I-9 verification for remote employees in Cincinnati, Dayton & NKY. Section 2 completed per employer instructions.',
  heroLede:
  'Remote hire in the Cincinnati area? We meet your new employee, examine their original documents, and complete Section 2 as your authorized representative.',
  need: [
@@ -353,7 +353,7 @@ export const businessPersonalServices: ServicePage[] = [
  },
  {
   title: 'Schedule within the deadline',
-  text: 'Call or text (513) 437-1915 with the start date Section 2 must be completed within three business days of it.',
+  text: 'Contact us with the start date Section 2 must be completed within three business days of it.',
  },
  {
   title: 'Original documents examined in person',
@@ -409,7 +409,7 @@ export const businessPersonalServices: ServicePage[] = [
  {
   question: 'How fast can you meet a new hire?',
   answer:
-  'Usually within the three-business-day window without trouble, schedule permitting often same-day or next-day in the Cincinnati area. Call or text (513) 437-1915 with the start date.',
+  'Usually within the three-business-day window without trouble, schedule permitting often same-day or next-day in the Cincinnati area. Contact us with the start date.',
  },
  ],
  related: ['office-visit-notary', 'business-contract-notary', 'mobile-notary', 'same-day-notary'],

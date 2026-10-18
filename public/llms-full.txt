@@ -6,7 +6,6 @@ This file combines the most important Notary Cincy LLM-readable content into one
 
 Notary Cincy is a mobile notary service serving Cincinnati, Dayton, and nearby Northern Kentucky communities. Notary Cincy travels to clients for notarizations at homes, hospitals, nursing facilities, offices, jails, and urgent signing locations when available.
 
-Phone and text: (513) 437-1915.
 Email: notarycincy@gmail.com.
 Address: 3808 Paxton Avenue STE 14A, Cincinnati, OH 45209.
 Booking: https://calendly.com/arrhen44/notary-appointment.
@@ -36,7 +35,7 @@ Can a notary come to a hospital in Cincinnati? Yes. Notary Cincy provides mobile
 
 Can a notary visit a nursing home? Yes. Nursing home and assisted living visits can be scheduled when the signer can communicate willingness to sign and has acceptable identification.
 
-Can a notary come after hours? Same-day and after-hours availability may be available by appointment. Call or text (513) 437-1915 for urgent timing.
+Can a notary come after hours? Same-day and after-hours availability may be available by appointment. Contact us for urgent timing.
 
 What should I bring to a notary appointment? Bring the unsigned document, valid photo ID for each signer, any required witnesses, and facility or parking instructions.
 

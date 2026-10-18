@@ -6,6 +6,8 @@ export const business = {
  email: 'notarycincy@gmail.com',
  url: 'https://notarycincy.com',
  bookingUrl: 'https://calendly.com/notarycincy/notary-appointment',
+ // Set to false to reopen online booking and remove the closed notice.
+ temporarilyClosed: true,
  addressLine1: '3808 Paxton Avenue STE 14A',
  city: 'Cincinnati',
  state: 'OH',
@@ -99,7 +101,7 @@ export const faqItems: FaqItem[] = [
  {
  question: 'Can a notary come after hours?',
  answer:
- 'Same-day and after-hours availability may be available by appointment. Call or text (513) 437-1915 for urgent timing.',
+ 'Same-day and after-hours availability may be available by appointment. Contact us for urgent timing.',
  link: { href: '/services/after-hours-notary', label: 'Explore after-hours notary appointments' },
  },
  {
@@ -259,21 +261,21 @@ export const blogHowToGuides: Record<string, string[]> = {
  'Sign only after the notary confirms the document and signer identity.',
  ],
  'can-a-notary-come-to-my-house-in-cincinnati': [
- 'Call or text Notary Cincy at (513) 437-1915 to confirm availability for your address.',
+ 'Contact Notary Cincy to confirm availability for your address.',
  'Have the unsigned document and valid photo ID for each signer ready at the appointment.',
  'Share any gate codes, parking details, or building access instructions in advance.',
  'Confirm whether witnesses are required and arrange them before the notary arrives.',
  'Sign documents only after the notary is present and has verified signer identity.',
  ],
  'how-fast-can-i-get-a-notary-in-cincinnati': [
- 'Call or text (513) 437-1915 as early as possible to check same-day availability.',
+ 'Contact us as early as possible to check same-day availability.',
  'Have the document printed and unsigned, with photo ID and any witnesses ready.',
  'Confirm your location so travel time can be estimated accurately.',
  'Discuss urgency and timing when calling so the earliest possible window can be offered.',
  'Be ready to sign immediately when the notary arrives to avoid delays.',
  ],
  'can-a-notary-come-to-good-samaritan-hospital-in-cincinnati': [
- 'Call or text (513) 437-1915 with the patient\'s room number and document type.',
+ 'Contact us with the patient\'s room number and document type.',
  'Confirm Good Samaritan Hospital visitor access hours and any unit-specific procedures.',
  'Have the patient\'s government-issued photo ID available or discuss alternatives before booking.',
  'Have the unsigned document ready and do not sign before the notary arrives.',
@@ -281,7 +283,7 @@ export const blogHowToGuides: Record<string, string[]> = {
  ],
  'where-can-i-get-a-power-of-attorney-notarized-in-cincinnati': [
  'Determine where the signer is located: home, hospital, nursing facility, office, or jail.',
- 'Call Notary Cincy at (513) 437-1915 to schedule a mobile appointment at that location.',
+ 'Contact Notary Cincy to schedule a mobile appointment at that location.',
  'Prepare the unsigned POA document and confirm whether witnesses are also required.',
  'Have a current government-issued photo ID ready for every person signing.',
  'Sign the document only after the notary is present and ready to witness.',
@@ -528,7 +530,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'Do you travel for same-day mobile notary appointments in Cincinnati?',
     answer:
-     'Yes, when the schedule allows. Call or text (513) 437-1915 as early as possible. Morning requests have the best odds for same-day service.',
+     'Yes, when the schedule allows. Contact us as early as possible. Morning requests have the best odds for same-day service.',
    },
    {
     question: 'How much does a mobile notary cost in Cincinnati?',
@@ -555,7 +557,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
  },
  'same-day-notary-cincinnati': {
   shortAnswer:
-   'Notary Cincy accepts same-day notary appointments across Cincinnati, Dayton, and Northern Kentucky when the schedule allows. Call or text (513) 437-1915 as early in the day as possible to secure a window.',
+   'Notary Cincy accepts same-day notary appointments across Cincinnati, Dayton, and Northern Kentucky when the schedule allows. Contact us as early in the day as possible to secure a window.',
   whoFor: [
    'Anyone facing a document deadline today',
    'People whose loan rate lock is about to expire',
@@ -573,7 +575,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'Is same-day notary service guaranteed in Cincinnati?',
     answer:
-     'No. Same-day is offered when the schedule allows. Morning requests have the best odds. Call or text (513) 437-1915 as early as possible to check availability.',
+     'No. Same-day is offered when the schedule allows. Morning requests have the best odds. Contact us as early as possible to check availability.',
    },
    {
     question: 'What documents can be handled same day?',
@@ -600,7 +602,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
  },
  'hospital-notary-cincinnati': {
   shortAnswer:
-   'Notary Cincy provides mobile notary appointments at Cincinnati-area hospitals when the signer has valid photo ID, is awake and aware, and the facility allows access. Call (513) 437-1915 to arrange a bedside visit.',
+   'Notary Cincy provides mobile notary appointments at Cincinnati-area hospitals when the signer has valid photo ID, is awake and aware, and the facility allows access. Contact us to arrange a bedside visit.',
   whoFor: [
    'Families needing a power of attorney before surgery or during a hospital stay',
    'Patients organizing estate or financial documents during admission',
@@ -668,7 +670,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'What if the nursing home resident does not have a photo ID?',
     answer:
-     'Some facilities have alternate identity procedures. Call (513) 437-1915 before booking to discuss options based on the specific resident and facility situation.',
+     'Some facilities have alternate identity procedures. Contact us before booking to discuss options based on the specific resident and facility situation.',
    },
    {
     question: 'What documents are most often needed at nursing homes?',
@@ -780,7 +782,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
  },
  'jail-notary-cincinnati': {
   shortAnswer:
-   'Notary Cincy coordinates mobile notary visits at Cincinnati-area jails and detention facilities when the facility permits access, the signer has acceptable identification, and the document can be handled at the facility. Call (513) 437-1915 to discuss the specifics before booking.',
+   'Notary Cincy coordinates mobile notary visits at Cincinnati-area jails and detention facilities when the facility permits access, the signer has acceptable identification, and the document can be handled at the facility. Contact us to discuss the specifics before booking.',
   whoFor: [
    'Family members with a loved one in custody who needs to sign a legal or estate document',
    'Attorneys with incarcerated clients who need notarized signatures',
@@ -803,7 +805,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'Does the jail need to approve the notary visit?',
     answer:
-     'Yes. Most facilities require advance coordination and many have appointment procedures for notary visits. Call (513) 437-1915 to begin coordinating.',
+     'Yes. Most facilities require advance coordination and many have appointment procedures for notary visits. Contact us to begin coordinating.',
    },
    {
     question: 'What documents are commonly notarized at jails?',
@@ -897,7 +899,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'What if a vehicle title transfer involves a deceased owner?',
     answer:
-     'Estate title transfers have different requirements depending on how the estate is being administered. Call (513) 437-1915 to discuss the specifics before booking.',
+     'Estate title transfers have different requirements depending on how the estate is being administered. Contact us to discuss the specifics before booking.',
    },
    {
     question: 'How much does it cost to notarize a vehicle title in Cincinnati?',
@@ -1106,7 +1108,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'How fast can you get to Hyde Park?',
     answer:
-     "Hyde Park is close to our Cincinnati base, so when the schedule allows, response is typically quick. Call or text (513) 437-1915 to check today's availability.",
+     "Hyde Park is close to our Cincinnati base, so when the schedule allows, response is typically quick. Contact us to check today's availability.",
    },
    {
     question: 'Do you handle loan signings for Hyde Park real estate closings?',
@@ -1142,7 +1144,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    {
     question: 'How fast can you get to UC Medical Center?',
     answer:
-     'Urgent hospital requests near the UC Health campus are prioritized when the schedule allows, often same-day. Call (513) 437-1915 with the room number and document.',
+     'Urgent hospital requests near the UC Health campus are prioritized when the schedule allows, often same-day. Contact us with the room number and document.',
    },
    {
     question: 'Do hospital staff need to approve the notary visit?',
@@ -1232,7 +1234,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    },
    {
     question: 'How fast can you get to Mason?',
-    answer: "Mason is within regular coverage. Call or text (513) 437-1915 for today's availability.",
+    answer: "Mason is within regular coverage. Contact us for today's availability.",
    },
    {
     question: 'How much does a power of attorney notarization cost in Mason?',
@@ -1307,7 +1309,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    },
    {
     question: 'How fast can you get to Covington?',
-    answer: 'Covington is minutes from our base, so when the schedule allows, response is typically quick. Call or text (513) 437-1915.',
+    answer: 'Covington is minutes from our base, so when the schedule allows, response is typically quick. Contact us.',
    },
    {
     question: 'Do you handle loan signings in Covington?',
@@ -1352,7 +1354,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    },
    {
     question: 'How fast can you get to Florence?',
-    answer: "Florence is within regular Northern Kentucky coverage. Call or text (513) 437-1915 for today's availability.",
+    answer: "Florence is within regular Northern Kentucky coverage. Contact us for today's availability.",
    },
    {
     question: 'How much does a mobile notary cost in Florence, KY?',
@@ -1387,7 +1389,7 @@ export const landingPageContent: Record<string, LandingPageContent> = {
    },
    {
     question: 'How fast can you get to Dayton for an urgent notarization?',
-    answer: 'Same-day requests are accommodated when the schedule allows. Call or text (513) 437-1915 as early as possible.',
+    answer: 'Same-day requests are accommodated when the schedule allows. Contact us as early as possible.',
    },
    {
     question: 'Do you handle loan signings in the Dayton area?',
@@ -1429,7 +1431,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
    {
     question: 'What if a signer does not have a photo ID?',
     answer:
-     'Most Ohio notarizations require valid photo ID. Call (513) 437-1915 before booking if a signer does not have current ID so we can assess the situation before scheduling.',
+     'Most Ohio notarizations require valid photo ID. Contact us before booking if a signer does not have current ID so we can assess the situation before scheduling.',
    },
   ],
  },
@@ -1450,7 +1452,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
    {
     question: 'Can I pay by credit card or Venmo?',
     answer:
-     'Payment options are confirmed at booking. Call or text (513) 437-1915 to ask about accepted payment methods for your appointment.',
+     'Payment options are confirmed at booking. Contact us to ask about accepted payment methods for your appointment.',
    },
   ],
  },
@@ -1461,7 +1463,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
    {
     question: 'Do I need to schedule a hospital notary visit in advance?',
     answer:
-     'Yes. Hospital notary visits require coordination with the signer and sometimes with the facility. Call (513) 437-1915 as soon as possible to confirm timing and access.',
+     'Yes. Hospital notary visits require coordination with the signer and sometimes with the facility. Contact us as soon as possible to confirm timing and access.',
    },
    {
     question: 'What if the patient signed the document before the notary arrived?',
@@ -1540,7 +1542,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'can-a-notary-come-after-hours': {
   shortAnswer:
-   'Yes, when the schedule allows. Notary Cincy accepts evening and weekend notary appointments across Cincinnati, Dayton, and Northern Kentucky. Call or text (513) 437-1915 as early as possible — after-hours windows are limited and fill quickly.',
+   'Yes, when the schedule allows. Notary Cincy accepts evening and weekend notary appointments across Cincinnati, Dayton, and Northern Kentucky. Contact us as early as possible — after-hours windows are limited and fill quickly.',
   faqs: [
    {
     question: 'How late can a notary come for an appointment in Cincinnati?',
@@ -1650,7 +1652,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
    {
     question: 'Does the Hamilton County jail allow notary visits?',
     answer:
-     'Policies vary and can change. Call (513) 437-1915 and we will work with you to contact the facility and confirm current access procedures before scheduling.',
+     'Policies vary and can change. Contact us and we will work with you to contact the facility and confirm current access procedures before scheduling.',
    },
    {
     question: 'What documents are most often notarized at jails in Cincinnati?',
@@ -1729,7 +1731,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'can-a-notary-come-to-my-house-in-cincinnati': {
   shortAnswer:
-   'Yes. Notary Cincy travels to homes throughout the Cincinnati, Dayton, and Northern Kentucky area for all standard notarizations including powers of attorney, vehicle titles, affidavits, and estate documents. Call or text (513) 437-1915 to confirm availability and schedule a home visit.',
+   'Yes. Notary Cincy travels to homes throughout the Cincinnati, Dayton, and Northern Kentucky area for all standard notarizations including powers of attorney, vehicle titles, affidavits, and estate documents. Contact us to confirm availability and schedule a home visit.',
   faqs: [
    {
     question: 'How far will a mobile notary travel to my house in Cincinnati?',
@@ -1750,12 +1752,12 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'how-fast-can-i-get-a-notary-in-cincinnati': {
   shortAnswer:
-   'Same-day notary service is available across Cincinnati, Dayton, and Northern Kentucky when the schedule allows. Morning calls have the best odds for same-day appointments. Call or text (513) 437-1915 as early as possible to check availability.',
+   'Same-day notary service is available across Cincinnati, Dayton, and Northern Kentucky when the schedule allows. Morning calls have the best odds for same-day appointments. Contact us as early as possible to check availability.',
   faqs: [
    {
     question: 'What is the fastest way to get a notary in Cincinnati?',
     answer:
-     'Call or text Notary Cincy at (513) 437-1915 as early as possible. Morning requests have the highest chance of a same-day window. Have the document, ID, and location ready to speed things up.',
+     'Contact Notary Cincy as early as possible. Morning requests have the highest chance of a same-day window. Have the document, ID, and location ready to speed things up.',
    },
    {
     question: 'Can I get a notary within an hour in Cincinnati?',
@@ -1797,7 +1799,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
    {
     question: 'How do I schedule a notary visit at UC Medical Center in Cincinnati?',
     answer:
-     "Call or text (513) 437-1915 with the patient's room number or unit, the document type, and any visitor access instructions. We will coordinate the visit as quickly as scheduling allows.",
+     "Contact us with the patient's room number or unit, the document type, and any visitor access instructions. We will coordinate the visit as quickly as scheduling allows.",
    },
    {
     question: 'What documents are most often notarized at UC Medical Center?',
@@ -1813,12 +1815,12 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'can-a-notary-come-to-christ-hospital-in-cincinnati': {
   shortAnswer:
-   'Yes. Notary Cincy provides mobile notary appointments at Christ Hospital in Cincinnati. The patient must have valid photo ID, be awake and willing to sign, and the facility must allow visitor access at the time of the appointment. Call (513) 437-1915 to coordinate.',
+   'Yes. Notary Cincy provides mobile notary appointments at Christ Hospital in Cincinnati. The patient must have valid photo ID, be awake and willing to sign, and the facility must allow visitor access at the time of the appointment. Contact us to coordinate.',
   faqs: [
    {
     question: 'How do I arrange a notary at Christ Hospital Cincinnati?',
     answer:
-     "Call or text (513) 437-1915 with the patient's room number, the document type, and any visitor access instructions. We will confirm timing and coordinate the visit.",
+     "Contact us with the patient's room number, the document type, and any visitor access instructions. We will confirm timing and coordinate the visit.",
    },
    {
     question: 'Can a notary come to Christ Hospital for a power of attorney signing?',
@@ -1834,12 +1836,12 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'can-a-notary-come-to-good-samaritan-hospital-in-cincinnati': {
   shortAnswer:
-   'Yes. Notary Cincy provides mobile notary appointments at Good Samaritan Hospital (TriHealth) in Cincinnati. The patient must have valid photo ID, be awake and willing to sign, and the facility must permit visitor access at the time of the appointment. Call (513) 437-1915 to coordinate.',
+   'Yes. Notary Cincy provides mobile notary appointments at Good Samaritan Hospital (TriHealth) in Cincinnati. The patient must have valid photo ID, be awake and willing to sign, and the facility must permit visitor access at the time of the appointment. Contact us to coordinate.',
   faqs: [
    {
     question: 'How do I arrange a notary visit at Good Samaritan Hospital Cincinnati?',
     answer:
-     "Call or text (513) 437-1915 with the patient's room number, document type, and any visitor access instructions. We will confirm scheduling as quickly as possible.",
+     "Contact us with the patient's room number, document type, and any visitor access instructions. We will confirm scheduling as quickly as possible.",
    },
    {
     question: 'What documents are most commonly notarized at Good Samaritan Hospital?',
@@ -1855,7 +1857,7 @@ export const blogPostContent: Record<string, BlogPostContent> = {
  },
  'where-can-i-get-a-power-of-attorney-notarized-in-cincinnati': {
   shortAnswer:
-   'In Cincinnati, a power of attorney can be notarized wherever the signer is located — home, hospital, nursing home, office, or assisted living. Notary Cincy travels to the signer\'s location throughout Greater Cincinnati, Dayton, and Northern Kentucky. Call (513) 437-1915 to schedule.',
+   'In Cincinnati, a power of attorney can be notarized wherever the signer is located — home, hospital, nursing home, office, or assisted living. Notary Cincy travels to the signer\'s location throughout Greater Cincinnati, Dayton, and Northern Kentucky. Contact us to schedule.',
   faqs: [
    {
     question: 'Can I get a power of attorney notarized at a hospital in Cincinnati?',

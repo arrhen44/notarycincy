@@ -21,7 +21,6 @@ const locationSchema = {
  provider: {
  '@type': 'LocalBusiness',
  name: business.name,
- telephone: business.phone,
  url: business.url,
  address: {
  '@type': 'PostalAddress',
@@ -47,8 +46,8 @@ const locationSchema = {
   <h1>Mobile Notary in {location.name}</h1>
   <p>{description}</p>
   <div class="subpage-actions">
-  <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call {business.phone}</a>
-  <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Text now</a>
+  {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call {business.phone}</a>}
+  {!business.temporarilyClosed && <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Text now</a>}
   </div>
   </div>
   <aside class="subpage-card">

@@ -7,7 +7,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Loan Signing Agent Cincinnati & Dayton | Notary Cincy',
  metaDescription:
- 'Certified loan signing agent for refinance, purchase & HELOC packages in Cincinnati, Dayton & Northern Kentucky. Evenings when available. Call/text (513) 437-1915.',
+ 'Certified loan signing agent for refinance, purchase & HELOC packages in Cincinnati, Dayton & Northern Kentucky. Evenings when available.',
  heroLede:
  'A certified signing agent who knows the package every signature, initial, and date line and guides borrowers through closing documents accurately and on time.',
  need: [
@@ -17,7 +17,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'The package gets scheduled',
-  text: 'You or your title company calls or texts (513) 437-1915 with the closing date, location, and document delivery method.',
+  text: 'You or your title company contacts us with the closing date, location, and document delivery method.',
  },
  {
   title: 'Documents received and reviewed',
@@ -73,7 +73,7 @@ export const realEstateLoanServices: ServicePage[] = [
  {
   question: 'Do you do same-day signings if the package just arrived?',
   answer:
-  'Often, schedule permitting. With e-documents we can print and be at the table within hours when the calendar allows. Call (513) 437-1915 the moment docs are out.',
+  'Often, schedule permitting. With e-documents we can print and be at the table within hours when the calendar allows. Contact us the moment docs are out.',
  },
  {
   question: 'Are you background-screened for title company work?',
@@ -90,7 +90,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Mortgage Closing Signing Service | Notary Cincy',
  metaDescription:
- 'Mobile mortgage closing signings at your home or office in Cincinnati, Dayton & NKY. Accurate, calm, on the lender’s timeline. Call/text (513) 437-1915.',
+ 'Mobile mortgage closing signings at your home or office in Cincinnati, Dayton & NKY. Accurate, calm, on the lender’s timeline.',
  heroLede:
  'Your mortgage closing, at your kitchen table. We bring the closing package to you and walk through it carefully no title office trip required.',
  need: [
@@ -100,7 +100,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Closing is scheduled',
-  text: 'Your lender or title company sets the date; we coordinate the time and place that works for you. Call or text (513) 437-1915.',
+  text: 'Your lender or title company sets the date; we coordinate the time and place that works for you. Contact us.',
  },
  {
   title: 'We receive and prepare the package',
@@ -173,7 +173,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Real Estate Closing Notary Services | Notary Cincy',
  metaDescription:
- 'Closing notary for buyers, sellers, deeds & transaction documents across Cincinnati, Dayton & Northern Kentucky. Mobile to any closing. Call/text (513) 437-1915.',
+ 'Closing notary for buyers, sellers, deeds & transaction documents across Cincinnati, Dayton & Northern Kentucky. Mobile to any closing.',
  heroLede:
  'Buyer side, seller side, cash deals, deed packages a closing notary for every flavor of real estate transaction across the tri-state.',
  need: [
@@ -183,7 +183,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Identify your side of the closing',
-  text: 'Buyer, seller, cash, FSBO, or remote signer call or text (513) 437-1915 with the closing date and document source.',
+  text: 'Buyer, seller, cash, FSBO, or remote signer contact us with the closing date and document source.',
  },
  {
   title: 'Coordinate with the closing party',
@@ -256,7 +256,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Home Purchase Closing Signing | Notary Cincy',
  metaDescription:
- 'Buyer-side purchase closing signings careful, on schedule, at your location in Cincinnati, Dayton & Northern Kentucky. Call/text (513) 437-1915.',
+ 'Buyer-side purchase closing signings careful, on schedule, at your location in Cincinnati, Dayton & Northern Kentucky.',
  heroLede:
  'Buying a home is the biggest signing of most people’s lives. We make the purchase package calm, accurate, and on time so you get the keys on schedule.',
  need: [
@@ -266,7 +266,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Clear-to-close triggers scheduling',
-  text: 'Once your lender issues the clear to close, we coordinate the signing time and place. Call or text (513) 437-1915.',
+  text: 'Once your lender issues the clear to close, we coordinate the signing time and place. Contact us.',
  },
  {
   title: 'Pre-appointment checklist',
@@ -339,7 +339,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Refinance Signing at Your Home | Notary Cincy',
  metaDescription:
- 'Refinance closing signings at your home, evenings when available Cincinnati, Dayton & Northern Kentucky. Rescission handled right. Call/text (513) 437-1915.',
+ 'Refinance closing signings at your home, evenings when available Cincinnati, Dayton & Northern Kentucky. Rescission handled right.',
  heroLede:
  'Refinancing should not cost you a day off. Evening and at-home refinance signings, with the rescission paperwork dated correctly the first time.',
  need: [
@@ -349,7 +349,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Docs out, signing scheduled',
-  text: 'Your lender releases the package; we coordinate same-day to next-day timing when available. Call or text (513) 437-1915.',
+  text: 'Your lender releases the package; we coordinate same-day to next-day timing when available. Contact us.',
  },
  {
   title: 'Printed and prepared',
@@ -405,7 +405,7 @@ export const realEstateLoanServices: ServicePage[] = [
  {
   question: 'My rate lock expires tomorrow. Can you sign tonight?',
   answer:
-  'When availability allows, yes urgent refi signings with e-docs can come together within hours. Call (513) 437-1915 the moment your lender releases documents.',
+  'When availability allows, yes urgent refi signings with e-docs can come together within hours. Contact us the moment your lender releases documents.',
  },
  {
   question: 'Do both spouses sign even if only one is on the loan?',
@@ -422,7 +422,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'HELOC Signing Service Cincinnati Area | Notary Cincy',
  metaDescription:
- 'HELOC & home equity loan signings at your home in Cincinnati, Dayton & Northern Kentucky. Quick, accurate, bank-ready. Call/text (513) 437-1915.',
+ 'HELOC & home equity loan signings at your home in Cincinnati, Dayton & Northern Kentucky. Quick, accurate, bank-ready.',
  heroLede:
  'Home equity lines and loans signed at your kitchen table. HELOC packages are shorter than full closings most appointments wrap in about 30 minutes.',
  need: [
@@ -432,7 +432,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Your bank approves the line',
-  text: 'The lender prepares closing documents; you or the bank schedules the mobile signing. Call or text (513) 437-1915.',
+  text: 'The lender prepares closing documents; you or the bank schedules the mobile signing. Contact us.',
  },
  {
   title: 'Package review in advance',
@@ -493,7 +493,7 @@ export const realEstateLoanServices: ServicePage[] = [
  {
   question: 'How fast can a HELOC signing happen?',
   answer:
-  'These are short appointments and easy to fit in often within a day or two, sometimes same-day when available. Call or text (513) 437-1915 with your timing.',
+  'These are short appointments and easy to fit in often within a day or two, sometimes same-day when available. Contact us with your timing.',
  },
  ],
  related: ['refinance-signing', 'loan-signing', 'home-visit-notary', 'same-day-notary'],
@@ -505,7 +505,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Signing Agent for Title Companies | Notary Cincy',
  metaDescription:
- 'Reliable notary signing agent for title & escrow companies in Cincinnati, Dayton & NKY. Clean packages, fast scanbacks, real communication. (513) 437-1915.',
+ 'Reliable notary signing agent for title & escrow companies in Cincinnati, Dayton & NKY. Clean packages, fast scanbacks, real communication.',
  heroLede:
  'Title companies: a local signing agent who confirms fast, communicates honestly, returns clean packages, and never lets your closing date slip without warning.',
  need: [
@@ -515,7 +515,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Send the order',
-  text: 'Call or text (513) 437-1915, or send the assignment with closing instructions, documents, and borrower contact info.',
+  text: 'Contact us, or send the assignment with closing instructions, documents, and borrower contact info.',
  },
  {
   title: 'Confirmation and borrower contact',
@@ -576,7 +576,7 @@ export const realEstateLoanServices: ServicePage[] = [
  {
   question: 'Can we set you up as a regular vendor?',
   answer:
-  'Yes recurring assignment relationships are welcome, schedule permitting. Call or text (513) 437-1915 to talk coverage, volume, and credentials.',
+  'Yes recurring assignment relationships are welcome, schedule permitting. Contact us to talk coverage, volume, and credentials.',
  },
  ],
  related: ['loan-signing', 'lender-closing-support', 'scanback-coordination', 'printing-coordination'],
@@ -588,7 +588,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Notary for Attorney Offices | Notary Cincy',
  metaDescription:
- 'On-call notary for law firms client signings, estate executions & closings at your office or your client’s location. Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'On-call notary for law firms client signings, estate executions & closings at your office or your client’s location. Cincinnati, Dayton & NKY.',
  heroLede:
  'Law firms: an on-call notary for client signings at your office or at your client’s hospital room, home, or facility when they cannot come to you.',
  need: [
@@ -598,7 +598,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Your office sends the request',
-  text: 'Call or text (513) 437-1915 with the matter type, signing location, document list, and any execution memo.',
+  text: 'Contact us with the matter type, signing location, document list, and any execution memo.',
  },
  {
   title: 'Logistics confirmed with your staff',
@@ -659,7 +659,7 @@ export const realEstateLoanServices: ServicePage[] = [
  {
   question: 'Can the firm set up a standing arrangement?',
   answer:
-  'Yes, schedule permitting several firms use us as their on-call mobile notary. Call (513) 437-1915 to discuss your typical volume and matter types.',
+  'Yes, schedule permitting several firms use us as their on-call mobile notary. Contact us to discuss your typical volume and matter types.',
  },
  ],
  related: ['legal-document-notary', 'will-notary', 'hospital-notary', 'witness-coordination'],
@@ -671,7 +671,7 @@ export const realEstateLoanServices: ServicePage[] = [
  category: 'real-estate-loan',
  seoTitle: 'Lender Closing Support Services | Notary Cincy',
  metaDescription:
- 'Closing support for lenders & credit unions borrower signings, clean packages & funding-aware timelines in Cincinnati, Dayton & NKY. (513) 437-1915.',
+ 'Closing support for lenders & credit unions borrower signings, clean packages & funding-aware timelines in Cincinnati, Dayton & NKY.',
  heroLede:
  'Lenders and credit unions: borrower signings handled professionally in the field, packages returned funding-ready, and a borrower experience that reflects well on you.',
  need: [
@@ -681,7 +681,7 @@ export const realEstateLoanServices: ServicePage[] = [
  steps: [
  {
   title: 'Send the closing assignment',
-  text: 'Call or text (513) 437-1915 with borrower details, package delivery method, and funding timeline.',
+  text: 'Contact us with borrower details, package delivery method, and funding timeline.',
  },
  {
   title: 'Borrower scheduled and confirmed',

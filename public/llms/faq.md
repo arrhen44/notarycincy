@@ -18,7 +18,7 @@ Yes. Nursing home and assisted living visits can be scheduled when the signer ca
 
 ## Can a notary come after hours?
 
-Same-day and after-hours availability may be available by appointment. Call or text (513) 437-1915 for urgent timing.
+Same-day and after-hours availability may be available by appointment. Contact us for urgent timing.
 
 ## What should I bring to a notary appointment?
 

@@ -2,8 +2,10 @@
 import { business } from '../data/site';
 ---
 
+{!business.temporarilyClosed && (
 <nav class="mobile-cta-bar" aria-label="Quick contact">
  <a href={`tel:${business.tel}`}>Call</a>
  <a href={`sms:${business.sms}`}>Text</a>
  <a href={business.bookingUrl} target="_blank" rel="noopener">Book</a>
 </nav>
+)}

@@ -60,7 +60,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  bringHeading: 'Have ready when we arrive',
  callout: null,
  ctaHeadline: 'Book a mobile notary we come to you',
- ctaBody: `Call or text ${business.phone} with your document type, location, and preferred time window.`,
+ ctaBody: `Contact us with your document type, location, and preferred time window.`,
  },
  'urgent-after-hours': {
  heroLabel: 'Urgent Notary',
@@ -68,7 +68,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  asideBody:
  'Evening and weekend slots fill quickly. The sooner you call, the better the odds of landing a window today.',
  asideCta: 'Check availability now',
- asideCtaHref: `tel:${business.tel}`,
+ asideCtaHref: '/#contact',
  needHeading: 'When you cannot wait for a regular appointment',
  stepsHeading: 'How to secure an urgent or after-hours appointment',
  docsHeading: 'Documents handled on short notice',
@@ -78,11 +78,11 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  callout: {
  badge: 'Availability',
  title: 'Same-day slots fill fast contact us immediately',
- body: `Call or text ${business.phone} as early as possible. We check the day's schedule and give you a straight answer confirmed window or the soonest alternative. No false promises.`,
+ body: `Contact us as early as possible. We check the day's schedule and give you a straight answer confirmed window or the soonest alternative. No false promises.`,
  variant: 'urgent',
  },
  ctaHeadline: 'Need a notary today? Call right now.',
- ctaBody: `Call or text ${business.phone} immediately same-day and after-hours appointments book fast and we fill what we can.`,
+ ctaBody: `Contact us immediately same-day and after-hours appointments book fast and we fill what we can.`,
  },
  'medical-care-facility': {
  heroLabel: 'Hospital & Facility Notary',
@@ -90,7 +90,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  asideBody:
  'We work around access rules, patient schedules, and medication timing. Quiet, respectful visits at the bedside.',
  asideCta: 'Call to arrange a visit',
- asideCtaHref: `tel:${business.tel}`,
+ asideCtaHref: '/#contact',
  needHeading: 'Why facility notarizations require careful advance planning',
  stepsHeading: 'How a bedside or facility appointment is arranged',
  docsHeading: 'Documents commonly needed in care settings',
@@ -104,7 +104,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  variant: 'info',
  },
  ctaHeadline: 'Arrange a compassionate facility notary visit',
- ctaBody: `Call or text ${business.phone} with the facility name, room number, document type, and patient condition so we can plan the visit correctly.`,
+ ctaBody: `Contact us with the facility name, room number, document type, and patient condition so we can plan the visit correctly.`,
  },
  'estate-legal': {
  heroLabel: 'Estate & Legal Documents',
@@ -112,7 +112,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  asideBody:
  'Powers of attorney, wills, and healthcare directives handled carefully at a location that works for your family.',
  asideCta: 'Schedule a careful appointment',
- asideCtaHref: `tel:${business.tel}`,
+ asideCtaHref: '/#contact',
  needHeading: 'Why proper notarization matters for estate and legal documents',
  stepsHeading: 'How estate document notarization works',
  docsHeading: 'Legal documents we notarize',
@@ -126,7 +126,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  variant: 'legal',
  },
  ctaHeadline: 'Notarize your estate documents with confidence',
- ctaBody: `Call or text ${business.phone} with the document type, number of signers, and your preferred location.`,
+ ctaBody: `Contact us with the document type, number of signers, and your preferred location.`,
  },
  'real-estate-loan': {
  heroLabel: 'Certified Signing Agent',
@@ -134,7 +134,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  asideBody:
  'Trained on the complete loan package every signature, initial, and date line with same-night scanbacks when required.',
  asideCta: 'Discuss your closing',
- asideCtaHref: `tel:${business.tel}`,
+ asideCtaHref: '/#contact',
  needHeading: 'What separates a certified signing agent from a general notary',
  stepsHeading: 'How a loan signing or real estate closing works',
  docsHeading: 'Closing documents we handle',
@@ -148,7 +148,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  variant: 'pro',
  },
  ctaHeadline: 'Schedule your loan signing or real estate closing',
- ctaBody: `Call or text ${business.phone} with the lender name, title company, property address, and preferred closing date.`,
+ ctaBody: `Contact us with the lender name, title company, property address, and preferred closing date.`,
  },
  'business-personal': {
  heroLabel: 'Personal & Business Notary',
@@ -165,7 +165,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  bringHeading: 'Bring to every appointment',
  callout: null,
  ctaHeadline: 'Get your document notarized no office trip required',
- ctaBody: `Call or text ${business.phone} to describe your document and choose a nearby meeting spot.`,
+ ctaBody: `Contact us to describe your document and choose a nearby meeting spot.`,
  },
  'apostille-logistics': {
  heroLabel: 'Apostille & Authentication',
@@ -173,7 +173,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  asideBody:
  'Coordinating with the Ohio Secretary of State and destination requirements so your documents are accepted abroad.',
  asideCta: 'Discuss requirements',
- asideCtaHref: `tel:${business.tel}`,
+ asideCtaHref: '/#contact',
  needHeading: 'How apostilles and document authentication work in Ohio',
  stepsHeading: 'Steps to apostille or authenticate your document',
  docsHeading: 'Documents requiring apostille or authentication',
@@ -187,7 +187,7 @@ const categoryConfig: Record<ServiceCategorySlug, CategoryConfig> = {
  variant: 'warning',
  },
  ctaHeadline: 'Start your apostille or authentication process',
- ctaBody: `Call or text ${business.phone} with your document type and destination country to discuss the requirements.`,
+ ctaBody: `Contact us with your document type and destination country to discuss the requirements.`,
  },
 };
 
@@ -201,7 +201,6 @@ const serviceSchema = {
  provider: {
  '@type': 'LocalBusiness',
  name: business.name,
- telephone: business.phone,
  url: business.url,
  address: {
  '@type': 'PostalAddress',
@@ -260,8 +259,8 @@ const faqSchema = {
   <h1>{service.name}</h1>
   <p>{service.heroLede}</p>
   <div class="subpage-actions">
-   <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
-   <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Check availability</a>
+   {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
+   {!business.temporarilyClosed && <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Check availability</a>}
   </div>
   </div>
   <aside class="subpage-card">
@@ -385,8 +384,8 @@ const faqSchema = {
   <h2>{config.ctaHeadline}</h2>
   <p>{config.ctaBody}</p>
   <div class="svc-final-actions">
-  <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
-  <a class="btn btn-outline-light btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book online</a>
+  {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
+  {!business.temporarilyClosed && <a class="btn btn-outline-light btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book online</a>}
   </div>
  </div>
  </section>

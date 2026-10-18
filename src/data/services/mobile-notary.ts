@@ -7,7 +7,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Mobile Notary Cincinnati, Dayton & NKY | Notary Cincy',
  metaDescription:
- 'Mobile notary service that comes to you across Cincinnati, Dayton, and Northern Kentucky. Fast response, evenings when available. Call/text (513) 437-1915.',
+ 'Mobile notary service that comes to you across Cincinnati, Dayton, and Northern Kentucky. Fast response, evenings when available.',
  heroLede:
  'Skip the trip to a notary office. A commissioned mobile notary meets you at your home, office, or another convenient location and completes the notarization on the spot.',
  need: [
@@ -17,7 +17,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Call or text with the basics',
-  text: 'Tell us the document type, how many signers, your location, and your preferred time. Call or text (513) 437-1915 to check availability.',
+  text: 'Tell us the document type, how many signers, your location, and your preferred time. Contact us to check availability.',
  },
  {
   title: 'We confirm the details',
@@ -68,7 +68,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'How fast can a mobile notary get to me?',
   answer:
-  'Response time depends on current bookings and your location. Many Cincinnati-area appointments can be scheduled the same day when available call or text (513) 437-1915 for the soonest opening.',
+  'Response time depends on current bookings and your location. Many Cincinnati-area appointments can be scheduled the same day when available contact us for the soonest opening.',
  },
  {
   question: 'How much does a mobile notary visit cost?',
@@ -100,7 +100,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'General Notarization Services | Notary Cincy',
  metaDescription:
- 'General notarization for affidavits, acknowledgments, jurats, and everyday documents. Mobile across Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'General notarization for affidavits, acknowledgments, jurats, and everyday documents. Mobile across Cincinnati, Dayton & NKY.',
  heroLede:
  'Everyday documents, done right the first time. We handle standard notarizations acknowledgments, jurats, signature witnessing at your location.',
  need: [
@@ -110,7 +110,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us what needs notarized',
-  text: 'Call or text (513) 437-1915 with the document name or a quick description, the number of signers, and your location.',
+  text: 'Contact us with the document name or a quick description, the number of signers, and your location.',
  },
  {
   title: 'We confirm the certificate type',
@@ -185,7 +185,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Traveling Notary We Come to You | Notary Cincy',
  metaDescription:
- 'Traveling notary serving Cincinnati, Dayton, and Northern Kentucky. We drive to your home, office, or facility, schedule permitting. Call/text (513) 437-1915.',
+ 'Traveling notary serving Cincinnati, Dayton, and Northern Kentucky. We drive to your home, office, or facility, schedule permitting.',
  heroLede:
  'A commissioned notary who drives to you across town or across the metro. Homes, offices, facilities, and meeting points throughout the tri-state.',
  need: [
@@ -195,7 +195,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Share the location and timing',
-  text: 'Call or text (513) 437-1915 with the address or area, the document type, and when you need it done.',
+  text: 'Contact us with the address or area, the document type, and when you need it done.',
  },
  {
   title: 'Get a confirmed quote',
@@ -241,7 +241,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'How far will a traveling notary go?',
   answer:
-  'We regularly cover Cincinnati, Dayton, and Northern Kentucky. Longer trips may be possible schedule permitting call or text (513) 437-1915 with the address and we will confirm.',
+  'We regularly cover Cincinnati, Dayton, and Northern Kentucky. Longer trips may be possible schedule permitting contact us with the address and we will confirm.',
  },
  {
   question: 'Is there a travel fee?',
@@ -268,7 +268,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Home Visit Notary Near Cincinnati | Notary Cincy',
  metaDescription:
- 'Notary who comes to your house in Cincinnati, Dayton, or Northern Kentucky. Comfortable, private at-home signings. Call/text (513) 437-1915 to schedule.',
+ 'Notary who comes to your house in Cincinnati, Dayton, or Northern Kentucky. Comfortable, private at-home signings.',
  heroLede:
  'Sign important documents at your own kitchen table. We bring the notary appointment to your home private, unhurried, and on your schedule when available.',
  need: [
@@ -278,7 +278,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Book your home appointment',
-  text: 'Call or text (513) 437-1915 with your address, the documents involved, and the times that work for your household.',
+  text: 'Contact us with your address, the documents involved, and the times that work for your household.',
  },
  {
   title: 'Prep checklist by text',
@@ -339,7 +339,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'How late can you come to a home?',
   answer:
-  'Evening home visits are available when the schedule permits. Call or text (513) 437-1915 to check the latest available slot.',
+  'Evening home visits are available when the schedule permits. Contact us to check the latest available slot.',
  },
  ],
  related: ['elderly-parent-poa-notary', 'will-notary', 'mobile-notary', 'after-hours-notary'],
@@ -351,7 +351,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Office Visit Notary for Businesses | Notary Cincy',
  metaDescription:
- 'Notary who comes to your workplace in Cincinnati, Dayton, or Northern Kentucky. Business documents signed without leaving the office. Call/text (513) 437-1915.',
+ 'Notary who comes to your workplace in Cincinnati, Dayton, or Northern Kentucky. Business documents signed without leaving the office.',
  heroLede:
  'Keep your team at their desks. We bring notary service to your office for contracts, corporate documents, and employee paperwork one visit, everything signed.',
  need: [
@@ -361,7 +361,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Schedule around your workday',
-  text: 'Call or text (513) 437-1915 with your office location, document count, and the meeting window that works.',
+  text: 'Contact us with your office location, document count, and the meeting window that works.',
  },
  {
   title: 'Send the document list ahead',
@@ -413,7 +413,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'Do you offer recurring visits for businesses?',
   answer:
-  'Yes, schedule permitting. Offices with weekly or monthly notary needs can text (513) 437-1915 to discuss a standing arrangement.',
+  'Yes, schedule permitting. Offices with weekly or monthly notary needs can contact us to discuss a standing arrangement.',
  },
  {
   question: 'Can coworkers serve as document witnesses?',
@@ -435,7 +435,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Cincinnati Mobile Notary Service | Notary Cincy',
  metaDescription:
- 'Cincinnati-based mobile notary serving Hyde Park, Oakley, West Chester, Mason & all of Hamilton County. Fast local response. Call/text (513) 437-1915.',
+ 'Cincinnati-based mobile notary serving Hyde Park, Oakley, West Chester, Mason & all of Hamilton County. Fast local response.',
  heroLede:
  'Your neighborhood notary, based right here in Cincinnati. From Hyde Park to West Chester, we reach most of the metro quickly often the same day when available.',
  need: [
@@ -445,7 +445,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Text your Cincinnati location',
-  text: 'Call or text (513) 437-1915 with your neighborhood, document type, and timing. Local requests often get quick answers.',
+  text: 'Contact us with your neighborhood, document type, and timing. Local requests often get quick answers.',
  },
  {
   title: 'Lock in your window',
@@ -492,7 +492,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'How quickly can you reach my Cincinnati neighborhood?',
   answer:
-  'Often within hours for central neighborhoods when the schedule allows. Call or text (513) 437-1915 with your location for a realistic arrival window.',
+  'Often within hours for central neighborhoods when the schedule allows. Contact us with your location for a realistic arrival window.',
  },
  {
   question: 'Do you cover all of Hamilton County?',
@@ -519,7 +519,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Dayton Mobile Notary Service | Notary Cincy',
  metaDescription:
- 'Mobile notary serving Dayton, Kettering, Centerville, Beavercreek & Springboro. We travel to homes, offices & facilities. Call/text (513) 437-1915.',
+ 'Mobile notary serving Dayton, Kettering, Centerville, Beavercreek & Springboro. We travel to homes, offices & facilities.',
  heroLede:
  'Mobile notary coverage up the I-75 corridor Dayton, Kettering, Centerville, Beavercreek, and the communities in between. We drive to you, schedule permitting.',
  need: [
@@ -529,7 +529,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us where in the Dayton area',
-  text: 'Call or text (513) 437-1915 with your city Dayton, Kettering, Centerville, Springboro, Beavercreek plus the document and timing.',
+  text: 'Contact us with your city Dayton, Kettering, Centerville, Springboro, Beavercreek plus the document and timing.',
  },
  {
   title: 'Get a realistic window',
@@ -581,7 +581,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'Can you do same-day in Dayton?',
   answer:
-  'Sometimes, depending on the day’s route. Same-day Dayton requests are honored when available call or text (513) 437-1915 early in the day for the best odds.',
+  'Sometimes, depending on the day’s route. Same-day Dayton requests are honored when available contact us early in the day for the best odds.',
  },
  {
   question: 'Which Dayton-area counties do you serve?',
@@ -603,7 +603,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Northern Kentucky Mobile Notary | Notary Cincy',
  metaDescription:
- 'Mobile notary serving Covington, Newport, Florence & Northern Kentucky. We cross the river to homes, offices & facilities. Call/text (513) 437-1915.',
+ 'Mobile notary serving Covington, Newport, Florence & Northern Kentucky. We cross the river to homes, offices & facilities.',
  heroLede:
  'Just across the river and ready to help. Mobile notary appointments throughout Covington, Newport, Florence, and the Northern Kentucky river cities.',
  need: [
@@ -613,7 +613,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Share your NKY location',
-  text: 'Call or text (513) 437-1915 with your city and county Covington, Newport, Florence, Independence plus the document type.',
+  text: 'Contact us with your city and county Covington, Newport, Florence, Independence plus the document type.',
  },
  {
   title: 'We confirm the right setup',
@@ -670,7 +670,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'How fast can you get to Covington or Newport?',
   answer:
-  'The river cities are minutes from our base, so when the schedule allows, response can be quick. Call or text (513) 437-1915 for today’s availability.',
+  'The river cities are minutes from our base, so when the schedule allows, response can be quick. Contact us for today’s availability.',
  },
  {
   question: 'Do you serve the CVG airport area?',
@@ -687,7 +687,7 @@ export const mobileNotaryServices: ServicePage[] = [
  category: 'mobile-notary',
  seoTitle: 'Airport & Hotel Notary Near CVG | Notary Cincy',
  metaDescription:
- 'Notary for travelers at CVG-area hotels and Cincinnati & Dayton lodging. Documents signed before your flight, when available. Call/text (513) 437-1915.',
+ 'Notary for travelers at CVG-area hotels and Cincinnati & Dayton lodging. Documents signed before your flight, when available.',
  heroLede:
  'In town for a night and need a notary? We meet travelers at hotels near CVG, downtown Cincinnati, and across the metro lobby, business center, or conference room.',
  need: [
@@ -697,7 +697,7 @@ export const mobileNotaryServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us your hotel and deadline',
-  text: 'Call or text (513) 437-1915 with the hotel name, your flight or checkout time, and the document type.',
+  text: 'Contact us with the hotel name, your flight or checkout time, and the document type.',
  },
  {
   title: 'We confirm feasibility fast',
@@ -748,7 +748,7 @@ export const mobileNotaryServices: ServicePage[] = [
  {
   question: 'I fly out in four hours. Can you make it?',
   answer:
-  'Sometimes it depends entirely on current bookings and your location. Call or text (513) 437-1915 right away and we will give you an immediate yes or no.',
+  'Sometimes it depends entirely on current bookings and your location. Contact us right away and we will give you an immediate yes or no.',
  },
  {
   question: 'Is a passport acceptable ID?',

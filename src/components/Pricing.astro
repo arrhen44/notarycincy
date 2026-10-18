@@ -14,7 +14,7 @@ import { business, prices } from '../data/site';
   <h3>{item.name}</h3>
   <p class="pricing-price">{item.price}</p>
   <p>{item.detail}</p>
-  <a class="pricing-link" href={business.bookingUrl} target="_blank" rel="noopener">Book this service</a>
+  {!business.temporarilyClosed && <a class="pricing-link" href={business.bookingUrl} target="_blank" rel="noopener">Book this service</a>}
   </article>
  ))}
  </div>

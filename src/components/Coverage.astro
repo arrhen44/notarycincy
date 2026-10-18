@@ -36,7 +36,7 @@ import { business, locations } from '../data/site';
 
  <p class="coverage-note reveal" style="--index:3">
  <strong>Can't find your county?</strong> Call us we regularly go beyond this list.
- <a href={`tel:${business.tel}`} style="color:var(--orange);font-weight:700;">{business.phone}</a>
+ {!business.temporarilyClosed && <a href={`tel:${business.tel}`} style="color:var(--orange);font-weight:700;">{business.phone}</a>}
  </p>
 
  <div class="location-link-grid" aria-label="City service pages">

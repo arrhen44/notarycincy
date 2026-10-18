@@ -47,9 +47,11 @@ import { business } from '../data/site';
       </div>
 
       <div class="ty-actions">
-        <a href={`tel:${business.tel}`} class="btn-ty-call">
+        {!business.temporarilyClosed && (
+<a href={`tel:${business.tel}`} class="btn-ty-call">
           Call / Text {business.phone}
         </a>
+)}
         <a href="/" class="btn-ty-home">Back to home</a>
       </div>
     </div>

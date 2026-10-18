@@ -96,5 +96,5 @@ export const DISCLAIMERS = {
  facility:
  'Facility appointments depend on facility access rules, valid signer identification, and the signer’s awareness and willingness to sign. Visits are coordinated with the facility where required.',
  availability:
- 'Same-day, after-hours, and weekend appointments are offered when available, schedule permitting. Call or text (513) 437-1915 to check current availability.',
+ 'Same-day, after-hours, and weekend appointments are offered when available, schedule permitting. Contact us to check current availability.',
 };

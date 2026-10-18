@@ -23,7 +23,6 @@ const serviceSchema = {
  provider: {
   '@type': 'LocalBusiness',
   name: business.name,
-  telephone: business.phone,
   url: business.url,
   address: {
    '@type': 'PostalAddress',
@@ -65,13 +64,15 @@ const combinedSchema = faqSchema ? [serviceSchema, faqSchema] : serviceSchema;
       <p>{page.description}</p>
      )}
      <div class="subpage-actions">
-      <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>
+      {!business.temporarilyClosed && (
+<a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>
        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5a19.79 19.79 0 01-2.9-8.72A2 2 0 012.15 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
        </svg>
        Call/Text {business.phone}
       </a>
-      <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Appointment</a>
+)}
+      {!business.temporarilyClosed && <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Appointment</a>}
      </div>
     </div>
     <aside class="subpage-card">
@@ -104,7 +105,7 @@ const combinedSchema = faqSchema ? [serviceSchema, faqSchema] : serviceSchema;
 
        <div class="mid-cta">
         <p>Ready to schedule? Call or text now and we can confirm availability for your location and document.</p>
-        <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+        {!business.temporarilyClosed && <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
        </div>
 
        {(content.internalLinks.length > 0 || relatedLinks.length > 0) && (
@@ -138,8 +139,8 @@ const combinedSchema = faqSchema ? [serviceSchema, faqSchema] : serviceSchema;
 
        <div class="bottom-cta">
         <p>Questions before booking? Call or text and we'll walk you through the process.</p>
-        <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
-        <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>
+        {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
+        {!business.temporarilyClosed && <a class="btn btn-outline btn-lg" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>}
        </div>
 
       </article>

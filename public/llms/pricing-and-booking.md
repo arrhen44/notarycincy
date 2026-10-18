@@ -12,7 +12,7 @@ Notary Cincy publishes clear package pricing before appointments. Final scope is
 
 The primary booking link is https://calendly.com/arrhen44/notary-appointment.
 
-For urgent same-day availability, call or text (513) 437-1915.
+For urgent same-day availability, contact us.
 
 ## What to Bring
 
@@ -20,4 +20,4 @@ Bring the unsigned document, current government-issued photo ID for each signer,
 
 ## Direct Answer
 
-A mobile notary appointment with Notary Cincy can be booked online through Calendly or by calling/texting (513) 437-1915. Package pricing starts at $35.
+A mobile notary appointment with Notary Cincy can be booked online through Calendly. Package pricing starts at $35.

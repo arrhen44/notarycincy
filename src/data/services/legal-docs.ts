@@ -7,7 +7,7 @@ export const legalDocsServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Legal Document Notarization | Notary Cincy',
  metaDescription:
- 'Mobile notarization for court filings, settlements, contracts & legal paperwork across Cincinnati, Dayton & Northern Kentucky. Call/text (513) 437-1915.',
+ 'Mobile notarization for court filings, settlements, contracts & legal paperwork across Cincinnati, Dayton & Northern Kentucky.',
  heroLede:
  'Court filings, settlement agreements, sworn statements legal paperwork notarized correctly, with the certificate wording courts and agencies expect.',
  need: [
@@ -17,7 +17,7 @@ export const legalDocsServices: ServicePage[] = [
  steps: [
  {
   title: 'Identify the document and destination',
-  text: 'Call or text (513) 437-1915 with the document type and where it is going court, agency, opposing counsel, or recorder.',
+  text: 'Contact us with the document type and where it is going court, agency, opposing counsel, or recorder.',
  },
  {
   title: 'We match the certificate to the requirement',
@@ -90,7 +90,7 @@ export const legalDocsServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Affidavit Notary Sworn Statements | Notary Cincy',
  metaDescription:
- 'Affidavits & sworn statements notarized with proper oaths in Cincinnati, Dayton & Northern Kentucky. Mobile appointments. Call/text (513) 437-1915.',
+ 'Affidavits & sworn statements notarized with proper oaths in Cincinnati, Dayton & Northern Kentucky. Mobile appointments.',
  heroLede:
  'Sworn statements done properly: oath administered, identity verified, jurat completed. Affidavit notarization at your home, office, or meeting spot.',
  need: [
@@ -173,7 +173,7 @@ export const legalDocsServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Jurat Notarization with Oath | Notary Cincy',
  metaDescription:
- 'Jurat notarization sign in person, sworn oath, proper certificate. Mobile service in Cincinnati, Dayton & Northern Kentucky. Call/text (513) 437-1915.',
+ 'Jurat notarization sign in person, sworn oath, proper certificate. Mobile service in Cincinnati, Dayton & Northern Kentucky.',
  heroLede:
  'When the certificate says “subscribed and sworn before me,” that is a jurat and it has rules. We administer the oath and complete it correctly, at your location.',
  need: [
@@ -183,7 +183,7 @@ export const legalDocsServices: ServicePage[] = [
  steps: [
  {
   title: 'Confirm a jurat is required',
-  text: 'Look for “subscribed and sworn” or “under oath” language. Unsure? Text a photo of the certificate section to (513) 437-1915.',
+  text: 'Look for “subscribed and sworn” or “under oath” language. Unsure? Text a photo of the certificate section to us.',
  },
  {
   title: 'Appear with ID, document unsigned',
@@ -256,7 +256,7 @@ export const legalDocsServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Acknowledgment Notarization | Notary Cincy',
  metaDescription:
- 'Notarial acknowledgments for deeds, POAs & contracts mobile across Cincinnati, Dayton & Northern Kentucky. Correct certificates. Call/text (513) 437-1915.',
+ 'Notarial acknowledgments for deeds, POAs & contracts mobile across Cincinnati, Dayton & Northern Kentucky. Correct certificates.',
  heroLede:
  'Deeds, powers of attorney, contracts documents that must be acknowledged before recording or use. We complete acknowledgments with recorder-ready certificates.',
  need: [
@@ -266,7 +266,7 @@ export const legalDocsServices: ServicePage[] = [
  steps: [
  {
   title: 'Identify the acknowledgment requirement',
-  text: 'Deeds, POAs, and many contracts specify acknowledgment wording. Text (513) 437-1915 a photo if you are unsure.',
+  text: 'Deeds, POAs, and many contracts specify acknowledgment wording. Send us a photo if you are unsure.',
  },
  {
   title: 'Appear with valid ID',
@@ -339,7 +339,7 @@ export const legalDocsServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Adoption Document Notary Cincinnati Area | Notary Cincy',
  metaDescription:
- 'Careful notarization for adoption paperwork home study forms, consents & international dossiers. Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'Careful notarization for adoption paperwork home study forms, consents & international dossiers. Cincinnati, Dayton & NKY.',
  heroLede:
  'Adoption paperwork is voluminous, deadline-driven, and deeply personal. We notarize it carefully including international dossiers headed for apostille.',
  need: [
@@ -349,7 +349,7 @@ export const legalDocsServices: ServicePage[] = [
  steps: [
  {
   title: 'Gather the agency’s checklist',
-  text: 'Your agency or attorney provides the document list. Call or text (513) 437-1915 with the count and any deadlines.',
+  text: 'Your agency or attorney provides the document list. Contact us with the count and any deadlines.',
  },
  {
   title: 'We plan the signing session',

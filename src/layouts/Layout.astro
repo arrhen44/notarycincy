@@ -11,7 +11,7 @@ export interface Props {
 
 const {
  title = "Mobile Notary Cincinnati | Book A Notary Today | Notary Cincy",
- description = `Notary Cincy provides mobile notary, loan signing, POA, and apostille appointments across Cincinnati and Dayton. Call ${business.phone}.`,
+ description = `Notary Cincy provides mobile notary, loan signing, POA, and apostille appointments across Cincinnati and Dayton.`,
  canonical = "https://notarycincy.com",
  schema = [],
 } = Astro.props;
@@ -21,7 +21,6 @@ const localBusinessSchema = {
  '@type': 'LocalBusiness',
  name: business.name,
  description: 'Mobile notary public serving Cincinnati metro and Dayton area',
- telephone: business.phone,
  url: business.url,
  address: {
  '@type': 'PostalAddress',

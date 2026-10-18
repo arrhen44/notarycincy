@@ -7,7 +7,7 @@ import { business } from '../../data/site';
 import { allServices, getServicesByCategory, serviceCategories } from '../../data/services';
 
 const title = 'Notary Services Cincinnati, Dayton & NKY | Notary Cincy';
-const description = `Browse all ${allServices.length} Notary Cincy mobile notary, loan signing & apostille services across Cincinnati, Dayton & Northern Kentucky. Call/text ${business.phone}.`;
+const description = `Browse all ${allServices.length} Notary Cincy mobile notary, loan signing & apostille services across Cincinnati, Dayton & Northern Kentucky.`;
 const canonical = `${business.url}/services`;
 
 const breadcrumbSchema = {
@@ -53,8 +53,8 @@ const collectionSchema = {
    serving Cincinnati, Dayton, and Northern Kentucky at homes, offices, hospitals, and beyond.
   </p>
   <div class="subpage-actions">
-   <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
-   <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Check availability</a>
+   {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
+   {!business.temporarilyClosed && <a class="btn btn-outline btn-lg" href={`sms:${business.sms}`}>Check availability</a>}
   </div>
   </div>
   <aside class="subpage-card">
@@ -89,8 +89,8 @@ const collectionSchema = {
  <section class="hub-final-cta">
  <div class="container">
   <h2>Fast, professional, and at your door</h2>
-  <p>Call or text {business.phone} to schedule a mobile notary appointment anywhere in the Cincinnati, Dayton, or Northern Kentucky area.</p>
-  <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+  <p>Contact us to schedule a mobile notary appointment anywhere in the Cincinnati, Dayton, or Northern Kentucky area.</p>
+  {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
  </div>
  </section>
  </main>

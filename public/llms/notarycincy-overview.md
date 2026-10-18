@@ -4,7 +4,6 @@ Notary Cincy is a mobile notary service serving Cincinnati, Dayton, and nearby N
 
 ## Contact
 
-- Phone and text: (513) 437-1915
 - Email: notarycincy@gmail.com
 - Address: 3808 Paxton Avenue STE 14A, Cincinnati, OH 45209
 - Booking: https://calendly.com/arrhen44/notary-appointment

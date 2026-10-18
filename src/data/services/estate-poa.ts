@@ -7,7 +7,7 @@ export const estatePoaServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Power of Attorney Notary Cincinnati | Notary Cincy',
  metaDescription:
- 'Mobile POA notarization at homes, hospitals & care facilities across Cincinnati, Dayton & Northern Kentucky. We come to the signer. Call/text (513) 437-1915.',
+ 'Mobile POA notarization at homes, hospitals & care facilities across Cincinnati, Dayton & Northern Kentucky. We come to the signer.',
  heroLede:
  'A power of attorney only works if it is executed correctly. We come to the signer home, hospital, or facility and make sure the notarization is done right.',
  need: [
@@ -21,7 +21,7 @@ export const estatePoaServices: ServicePage[] = [
  },
  {
   title: 'Book around the signer',
-  text: 'Call or text (513) 437-1915 with the signer’s location home, hospital, or facility and any timing pressure.',
+  text: 'Contact us with the signer’s location home, hospital, or facility and any timing pressure.',
  },
  {
   title: 'We confirm witnesses and ID',
@@ -74,7 +74,7 @@ export const estatePoaServices: ServicePage[] = [
  {
   question: 'My parent is in the hospital. Can you come today?',
   answer:
-  'Hospital POA signings are our most common urgent request and are prioritized when availability allows. The patient must be aware, willing, and have ID present. Call (513) 437-1915 with the details.',
+  'Hospital POA signings are our most common urgent request and are prioritized when availability allows. The patient must be aware, willing, and have ID present. Contact us with the details.',
  },
  {
   question: 'Can you tell me which type of POA I need?',
@@ -91,7 +91,7 @@ export const estatePoaServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'POA Notary for Elderly Parents | Notary Cincy',
  metaDescription:
- 'Helping families notarize a parent’s power of attorney at home, in care facilities, or hospitals across Cincinnati, Dayton & NKY. Call/text (513) 437-1915.',
+ 'Helping families notarize a parent’s power of attorney at home, in care facilities, or hospitals across Cincinnati, Dayton & NKY.',
  heroLede:
  'Getting a parent’s power of attorney signed is stressful enough. We handle the notarization with patience and respect, wherever your mom or dad is.',
  need: [
@@ -105,7 +105,7 @@ export const estatePoaServices: ServicePage[] = [
  },
  {
   title: 'Tell us about your parent’s situation',
-  text: 'Call or text (513) 437-1915 location, alertness, ID status, and any timing pressure from health events.',
+  text: 'Contact us location, alertness, ID status, and any timing pressure from health events.',
  },
  {
   title: 'We plan the visit for success',
@@ -161,7 +161,7 @@ export const estatePoaServices: ServicePage[] = [
  {
   question: 'How soon should we do this?',
   answer:
-  'As soon as the document is ready. Capacity questions only get harder with time. When the attorney says the document is prepared, call or text (513) 437-1915 and we will find the earliest workable visit.',
+  'As soon as the document is ready. Capacity questions only get harder with time. When the attorney says the document is prepared, contact us and we will find the earliest workable visit.',
  },
  ],
  related: ['power-of-attorney-notary', 'nursing-home-notary', 'medical-directive-notary', 'home-visit-notary'],
@@ -173,7 +173,7 @@ export const estatePoaServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Medical Directive & Living Will Notary | Notary Cincy',
  metaDescription:
- 'Notarization for living wills, advance directives & healthcare POAs in Cincinnati, Dayton & NKY at home or bedside. Call/text (513) 437-1915 to schedule.',
+ 'Notarization for living wills, advance directives & healthcare POAs in Cincinnati, Dayton & NKY at home or bedside.',
  heroLede:
  'Advance directives, living wills, healthcare powers of attorney the documents that speak when you cannot. We make sure they are executed properly.',
  need: [
@@ -187,7 +187,7 @@ export const estatePoaServices: ServicePage[] = [
  },
  {
   title: 'Check the witness rules with us',
-  text: 'Call or text (513) 437-1915 and we will flag who can and cannot witness your specific document before the visit.',
+  text: 'Contact us and we will flag who can and cannot witness your specific document before the visit.',
  },
  {
   title: 'Gather signer, ID, and witnesses',
@@ -239,7 +239,7 @@ export const estatePoaServices: ServicePage[] = [
  {
   question: 'Can you notarize a directive at the hospital before surgery?',
   answer:
-  'Yes, when availability and facility access allow these visits are prioritized. The patient must be aware and willing, with ID present. Call (513) 437-1915 with the surgery timing.',
+  'Yes, when availability and facility access allow these visits are prioritized. The patient must be aware and willing, with ID present. Contact us with the surgery timing.',
  },
  {
   question: 'Should the directive be signed at the same time as my POA and will?',
@@ -256,7 +256,7 @@ export const estatePoaServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Will Signing & Notary Support | Notary Cincy',
  metaDescription:
- 'Notary support for will signings & self-proving affidavits in Cincinnati, Dayton & NKY. Witnesses coordinated, executed correctly. Call/text (513) 437-1915.',
+ 'Notary support for will signings & self-proving affidavits in Cincinnati, Dayton & NKY. Witnesses coordinated, executed correctly.',
  heroLede:
  'Will signings done correctly: proper witnesses, self-proving affidavits notarized, and a calm signing ceremony at your home or attorney’s office.',
  need: [
@@ -270,7 +270,7 @@ export const estatePoaServices: ServicePage[] = [
  },
  {
   title: 'Plan the signing ceremony',
-  text: 'Call or text (513) 437-1915. We confirm witness count and eligibility beneficiaries generally should not witness.',
+  text: 'Contact us. We confirm witness count and eligibility beneficiaries generally should not witness.',
  },
  {
   title: 'Everyone signs in sequence',
@@ -338,7 +338,7 @@ export const estatePoaServices: ServicePage[] = [
  category: 'estate-legal',
  seoTitle: 'Estate Document Notary Services | Notary Cincy',
  metaDescription:
- 'Notarization for trusts, deeds, beneficiary forms & full estate packets across Cincinnati, Dayton & NKY. One mobile visit. Call/text (513) 437-1915.',
+ 'Notarization for trusts, deeds, beneficiary forms & full estate packets across Cincinnati, Dayton & NKY. One mobile visit.',
  heroLede:
  'Trusts, deeds, beneficiary designations, full estate packets we notarize the whole stack in one organized visit, at your home or your attorney’s office.',
  need: [
@@ -348,7 +348,7 @@ export const estatePoaServices: ServicePage[] = [
  steps: [
  {
   title: 'Send us the document list',
-  text: 'Call or text (513) 437-1915 with what is in the packet trust, deeds, POAs, directives so we can plan certificates and witnesses.',
+  text: 'Contact us with what is in the packet trust, deeds, POAs, directives so we can plan certificates and witnesses.',
  },
  {
   title: 'Confirm signers and witnesses',

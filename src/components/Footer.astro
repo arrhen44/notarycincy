@@ -17,7 +17,7 @@ const featuredGuides = [
  <div>
   <div class="footer-brand-name">Notary<span>Cincy</span></div>
   <p class="footer-tagline">Cincinnati's mobile notary. At your door in hours, across Cincinnati and Dayton.</p>
-  <a href={`tel:${business.tel}`} class="footer-phone-link">{business.phone}</a>
+  {!business.temporarilyClosed && <a href={`tel:${business.tel}`} class="footer-phone-link">{business.phone}</a>}
   <p class="footer-address">{business.addressDisplay}</p>
  </div>
 
@@ -54,9 +54,9 @@ const featuredGuides = [
  <div>
   <p class="footer-col-title">Contact</p>
   <ul class="footer-links" role="list">
-  <li><a href={`tel:${business.tel}`}>{business.phone}</a></li>
-  <li><a href={`sms:${business.sms}`}>Text availability</a></li>
-  <li><a href={business.bookingUrl} target="_blank" rel="noopener">Book online</a></li>
+  {!business.temporarilyClosed && <li><a href={`tel:${business.tel}`}>{business.phone}</a></li>}
+  {!business.temporarilyClosed && <li><a href={`sms:${business.sms}`}>Text availability</a></li>}
+  {!business.temporarilyClosed && <li><a href={business.bookingUrl} target="_blank" rel="noopener">Book online</a></li>}
   <li><a href={business.googleReviewUrl} target="_blank" rel="noopener">Google reviews</a></li>
   </ul>
  </div>

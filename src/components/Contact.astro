@@ -5,63 +5,78 @@ import { business } from '../data/site';
 <section class="contact" id="contact" aria-labelledby="contact-heading">
  <div class="container">
 
+ {business.temporarilyClosed ? (
+ <div class="contact-closed reveal" style="--index:0">
+  <span class="section-label">Temporarily Closed</span>
+  <h2 class="contact-info-title" id="contact-heading">We're not taking appointments right now.</h2>
+  <p class="contact-copy">
+  We apologize for the inconvenience. Notary Cincy is temporarily closed and online
+  booking is paused. Thank you for your patience. We hope to serve you again soon.
+  </p>
+ </div>
+ ) : (
  <div class="contact-grid">
 
- <!-- Left: Phone + info -->
- <div class="reveal" style="--index:0">
-  <span class="section-label">Get in Touch</span>
-  <h2 class="contact-info-title" id="contact-heading">Ready to book?</h2>
-  <p class="contact-copy">Pick a time online or call/text for urgent same-day availability.</p>
+  <!-- Left: Phone + info -->
+  <div class="reveal" style="--index:0">
+   <span class="section-label">Get in Touch</span>
+   <h2 class="contact-info-title" id="contact-heading">Ready to book?</h2>
+   <p class="contact-copy">Pick a time online or call/text for urgent same-day availability.</p>
 
-  <a href={`tel:${business.tel}`} class="contact-phone">{business.phone}</a>
-  <a href={business.bookingUrl} class="contact-book-link" target="_blank" rel="noopener">Book online with Calendly</a>
+   <a href={`tel:${business.tel}`} class="contact-phone">{business.phone}</a>
+   <a href={business.bookingUrl} class="contact-book-link" target="_blank" rel="noopener">Book online with Calendly</a>
 
-  <p class="contact-hours">
-  Monday – Sunday, 8am – 9pm<br />
-  Same-day appointments available<br />
-  Cincinnati metro &amp; Dayton area<br />
-  {business.addressDisplay}
-  </p>
+   <p class="contact-hours">
+   Monday – Sunday, 8am – 9pm<br />
+   Same-day appointments available<br />
+   Cincinnati metro &amp; Dayton area<br />
+   {business.addressDisplay}
+   </p>
 
-  <div class="contact-badges">
-  <span class="contact-badge"><span class="badge-dot"></span>NNA Certified</span>
-  <span class="contact-badge"><span class="badge-dot"></span>E&amp;O Insured</span>
-  <span class="contact-badge"><span class="badge-dot"></span>Background Screened</span>
-  </div>
- </div>
-
- <!-- Right: Booking CTA card -->
- <div class="reveal" style="--index:1">
-  <div class="calendly-card" aria-label="Book a notary appointment">
-  <div class="calendly-card-header">
-   <div>
-   <span class="calendly-kicker">Schedule online</span>
-   <h3>Book your notary appointment</h3>
+   <div class="contact-badges">
+   <span class="contact-badge"><span class="badge-dot"></span>NNA Certified</span>
+   <span class="contact-badge"><span class="badge-dot"></span>E&amp;O Insured</span>
+   <span class="contact-badge"><span class="badge-dot"></span>Background Screened</span>
    </div>
   </div>
-  <div class="booking-cta-body">
-   <ul class="booking-steps">
-   <li><span class="step-num">1</span>Click the button below</li>
-   <li><span class="step-num">2</span>Pick a date &amp; time on Calendly</li>
-   <li><span class="step-num">3</span>We confirm within 15 minutes</li>
-   </ul>
-   <a href={business.bookingUrl} class="btn btn-book-cta" target="_blank" rel="noopener">
-   Book Online Now →
-   </a>
-   <p class="booking-cta-note">Opens in a new tab &middot; Takes about 60 seconds</p>
-   <div class="booking-cta-divider">or</div>
-   <a href={`tel:${business.tel}`} class="btn btn-book-call">
-   Call / Text {business.phone}
-   </a>
-  </div>
-  </div>
- </div>
 
+  <!-- Right: Booking CTA card -->
+  <div class="reveal" style="--index:1">
+   <div class="calendly-card" aria-label="Book a notary appointment">
+   <div class="calendly-card-header">
+    <div>
+    <span class="calendly-kicker">Schedule online</span>
+    <h3>Book your notary appointment</h3>
+    </div>
+   </div>
+   <div class="booking-cta-body">
+    <ul class="booking-steps">
+    <li><span class="step-num">1</span>Click the button below</li>
+    <li><span class="step-num">2</span>Pick a date &amp; time on Calendly</li>
+    <li><span class="step-num">3</span>We confirm within 15 minutes</li>
+    </ul>
+    <a href={business.bookingUrl} class="btn btn-book-cta" target="_blank" rel="noopener">
+    Book Online Now →
+    </a>
+    <p class="booking-cta-note">Opens in a new tab &middot; Takes about 60 seconds</p>
+    <div class="booking-cta-divider">or</div>
+    <a href={`tel:${business.tel}`} class="btn btn-book-call">
+    Call / Text {business.phone}
+    </a>
+   </div>
+   </div>
+  </div>
  </div>
+ )}
  </div>
 </section>
 
 <style>
+.contact-closed {
+ max-width: 680px;
+ margin-inline: auto;
+ text-align: center;
+}
 .booking-cta-body {
  padding: 32px 28px 28px;
  display: flex;

@@ -89,8 +89,8 @@ const schema = schemas.length === 1 ? schemas[0] : schemas;
 
     <div class="article-cta article-cta--mid">
      <strong>Ready to schedule?</strong>
-     <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
-     <a class="btn btn-outline" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>
+     {!business.temporarilyClosed && <a class="btn btn-primary" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
+     {!business.temporarilyClosed && <a class="btn btn-outline" href={business.bookingUrl} target="_blank" rel="noopener">Book Online</a>}
     </div>
 
     {content?.faqs?.length && (
@@ -121,7 +121,7 @@ const schema = schemas.length === 1 ? schemas[0] : schemas;
     <div class="article-cta article-cta--bottom">
      <strong>Need this handled today?</strong>
      <p>Call or text and we will confirm availability for your location and document type.</p>
-     <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>
+     {!business.temporarilyClosed && <a class="btn btn-primary btn-lg" href={`tel:${business.tel}`}>Call/Text {business.phone}</a>}
     </div>
    </div>
   </article>

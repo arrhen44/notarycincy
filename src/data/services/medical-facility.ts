@@ -7,7 +7,7 @@ export const medicalFacilityServices: ServicePage[] = [
  category: 'medical-care-facility',
  seoTitle: 'Hospital Notary Visits Cincinnati Area | Notary Cincy',
  metaDescription:
- 'Bedside notary visits at Cincinnati, Dayton & NKY hospitals. Patient, experienced with POAs and directives. Facility rules apply. Call/text (513) 437-1915.',
+ 'Bedside notary visits at Cincinnati, Dayton & NKY hospitals. Patient, experienced with POAs and directives. Facility rules apply.',
  heroLede:
  'When a loved one is hospitalized and paperwork cannot wait, we come to the bedside. Calm, experienced hospital visits across the Cincinnati, Dayton, and Northern Kentucky metro.',
  need: [
@@ -17,7 +17,7 @@ export const medicalFacilityServices: ServicePage[] = [
  steps: [
  {
   title: 'Call with the hospital details',
-  text: 'Call or text (513) 437-1915 with the hospital, room number, the document, and the patient’s condition and alertness.',
+  text: 'Contact us with the hospital, room number, the document, and the patient’s condition and alertness.',
  },
  {
   title: 'Confirm the requirements together',
@@ -79,7 +79,7 @@ export const medicalFacilityServices: ServicePage[] = [
  {
   question: 'How fast can you get to the hospital?',
   answer:
-  'Urgent hospital requests are prioritized when the schedule allows often same-day for Cincinnati-area hospitals. Call (513) 437-1915 and we will give you a realistic arrival time.',
+  'Urgent hospital requests are prioritized when the schedule allows often same-day for Cincinnati-area hospitals. Contact us and we will give you a realistic arrival time.',
  },
  {
   question: 'Do you handle hospice signings?',
@@ -96,7 +96,7 @@ export const medicalFacilityServices: ServicePage[] = [
  category: 'medical-care-facility',
  seoTitle: 'Nursing Home Notary Visits | Notary Cincy',
  metaDescription:
- 'Patient notary visits to nursing homes & assisted living in Cincinnati, Dayton & NKY. POAs, directives, estate documents. Call/text (513) 437-1915.',
+ 'Patient notary visits to nursing homes & assisted living in Cincinnati, Dayton & NKY. POAs, directives, estate documents.',
  heroLede:
  'Unhurried, respectful notary visits for residents of nursing homes and assisted living communities. We work at the resident’s pace, every time.',
  need: [
@@ -106,7 +106,7 @@ export const medicalFacilityServices: ServicePage[] = [
  steps: [
  {
   title: 'Tell us about the resident and facility',
-  text: 'Call or text (513) 437-1915 with the facility name, the document, and the resident’s communication ability and ID situation.',
+  text: 'Contact us with the facility name, the document, and the resident’s communication ability and ID situation.',
  },
  {
   title: 'Coordinate with the facility',
@@ -180,7 +180,7 @@ export const medicalFacilityServices: ServicePage[] = [
  category: 'medical-care-facility',
  seoTitle: 'Care Facility Notary Services | Notary Cincy',
  metaDescription:
- 'Notary visits to rehab, hospice, group homes & care facilities across Cincinnati, Dayton & NKY. Respectful, by appointment. Call/text (513) 437-1915.',
+ 'Notary visits to rehab, hospice, group homes & care facilities across Cincinnati, Dayton & NKY. Respectful, by appointment.',
  heroLede:
  'Rehab centers, hospice, group homes, long-term care wherever your loved one is receiving care, we bring the notary appointment to them.',
  need: [
@@ -190,7 +190,7 @@ export const medicalFacilityServices: ServicePage[] = [
  steps: [
  {
   title: 'Describe the facility and situation',
-  text: 'Call or text (513) 437-1915 with the facility type and name, the document, and the signer’s condition.',
+  text: 'Contact us with the facility type and name, the document, and the signer’s condition.',
  },
  {
   title: 'We confirm access and timing',
@@ -236,7 +236,7 @@ export const medicalFacilityServices: ServicePage[] = [
  {
   question: 'Do you visit hospice patients?',
   answer:
-  'Yes. Hospice signings receive our most careful handling. The signer must still be aware and willing at the time of signing when timing matters, call (513) 437-1915 and we will prioritize the visit when availability allows.',
+  'Yes. Hospice signings receive our most careful handling. The signer must still be aware and willing at the time of signing when timing matters, contact us and we will prioritize the visit when availability allows.',
  },
  {
   question: 'The facility has restricted visiting hours. Can you work with that?',
@@ -263,7 +263,7 @@ export const medicalFacilityServices: ServicePage[] = [
  category: 'medical-care-facility',
  seoTitle: 'Jail & Detention Facility Notary | Notary Cincy',
  metaDescription:
- 'Notary visits to jails & detention facilities in the Cincinnati, Dayton & NKY area. Facility approval required. Discreet, professional. Call/text (513) 437-1915.',
+ 'Notary visits to jails & detention facilities in the Cincinnati, Dayton & NKY area. Facility approval required. Discreet, professional.',
  heroLede:
  'Documents do not pause for incarceration. We coordinate notary visits to jails and detention facilities throughout the tri-state discreetly and by the facility’s rules.',
  need: [
@@ -273,7 +273,7 @@ export const medicalFacilityServices: ServicePage[] = [
  steps: [
  {
   title: 'Call with the facility and inmate details',
-  text: 'Call (513) 437-1915 with the facility name, the person’s name and booking information, and the document involved.',
+  text: 'Contact us with the facility name, the person’s name and booking information, and the document involved.',
  },
  {
   title: 'We confirm facility procedures',

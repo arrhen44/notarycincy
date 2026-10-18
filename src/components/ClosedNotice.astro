@@ -1,0 +1,62 @@
+---
+import { business } from '../data/site';
+---
+
+{business.temporarilyClosed && (
+ <section class="closed-notice" id="closed" aria-labelledby="closed-heading">
+ <div class="container">
+  <div class="closed-notice-card">
+  <span class="closed-notice-label">Temporarily Closed</span>
+  <h2 id="closed-heading">We're temporarily closed.</h2>
+  <p>
+   We apologize for the inconvenience. Notary Cincy is on hold for now and is not
+   accepting appointments or bookings at this time. Thank you for your patience and
+   support. We look forward to serving you again.
+  </p>
+  </div>
+ </div>
+ </section>
+)}
+
+<style>
+.closed-notice {
+ padding: 32px 0 0;
+}
+
+.closed-notice-card {
+ background: var(--navy);
+ color: var(--white);
+ border-radius: var(--radius-lg);
+ border-left: 6px solid var(--orange);
+ padding: 28px 32px;
+ box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.closed-notice-label {
+ display: inline-block;
+ font-size: 0.75rem;
+ font-weight: 800;
+ letter-spacing: 0.12em;
+ text-transform: uppercase;
+ color: var(--orange);
+ margin-bottom: 8px;
+}
+
+.closed-notice-card h2 {
+ color: var(--white);
+ margin: 0 0 10px;
+}
+
+.closed-notice-card p {
+ margin: 0;
+ max-width: 680px;
+ line-height: 1.6;
+ color: rgba(255, 255, 255, 0.88);
+}
+
+@media (max-width: 600px) {
+ .closed-notice-card {
+  padding: 22px 20px;
+ }
+}
+</style>

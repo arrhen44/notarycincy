@@ -17,9 +17,11 @@ import { business } from '../data/site';
   <li><a href="/#coverage">Coverage</a></li>
   <li><a href="/blog">Blog</a></li>
   <li><a href="/#contact">Contact</a></li>
+  {!business.temporarilyClosed && (
   <li class="nav-cta">
   <a href={business.bookingUrl} class="btn btn-primary" target="_blank" rel="noopener">Book Now</a>
   </li>
+  )}
  </ul>
  </div>
  </div>

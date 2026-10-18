@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import Hero from '../components/Hero.astro';
+import ClosedNotice from '../components/ClosedNotice.astro';
 import Services from '../components/Services.astro';
 import Pricing from '../components/Pricing.astro';
 import HomepageCtas from '../components/HomepageCtas.astro';
@@ -11,7 +12,6 @@ import Process from '../components/Process.astro';
 import Testimonials from '../components/Testimonials.astro';
 import BlogPreview from '../components/BlogPreview.astro';
 import FAQ from '../components/FAQ.astro';
-import CalendlyEmbed from '../components/CalendlyEmbed.astro';
 import Contact from '../components/Contact.astro';
 import Footer from '../components/Footer.astro';
 import StickyMobileCTA from '../components/StickyMobileCTA.astro';
@@ -34,8 +34,8 @@ const faqSchema = {
 <Layout schema={faqSchema}>
  <Nav />
  <main>
+ <ClosedNotice />
  <Hero />
- <CalendlyEmbed />
  <Services />
  <Pricing />
  <HomepageCtas />

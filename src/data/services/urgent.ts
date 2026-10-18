@@ -7,7 +7,7 @@ export const urgentServices: ServicePage[] = [
  category: 'urgent-after-hours',
  seoTitle: 'Same-Day Notary Cincinnati & Dayton | Notary Cincy',
  metaDescription:
- 'Need it notarized today? Same-day mobile notary across Cincinnati, Dayton & Northern Kentucky when available. Call/text (513) 437-1915 to check timing.',
+ 'Need it notarized today? Same-day mobile notary across Cincinnati, Dayton & Northern Kentucky when available.',
  heroLede:
  'Call this morning, sign this afternoon. When the schedule allows, we complete same-day mobile notarizations across the Cincinnati, Dayton, and Northern Kentucky metro.',
  need: [
@@ -17,7 +17,7 @@ export const urgentServices: ServicePage[] = [
  steps: [
  {
   title: 'Reach out as early as you can',
-  text: 'Call or text (513) 437-1915 with your location, document type, and hard deadline. Morning requests have the best odds.',
+  text: 'Contact us with your location, document type, and hard deadline. Morning requests have the best odds.',
  },
  {
   title: 'Get a straight answer',
@@ -64,7 +64,7 @@ export const urgentServices: ServicePage[] = [
  {
   question: 'Is same-day service guaranteed?',
   answer:
-  'No it depends on the day’s bookings and your location. We never promise what we cannot deliver. Call or text (513) 437-1915 and you will get an honest yes, no, or “here is the soonest I can do.”',
+  'No it depends on the day’s bookings and your location. We never promise what we cannot deliver. Contact us and you will get an honest yes, no, or “here is the soonest I can do.”',
  },
  {
   question: 'Does same-day cost extra?',
@@ -91,7 +91,7 @@ export const urgentServices: ServicePage[] = [
  category: 'urgent-after-hours',
  seoTitle: 'Emergency Notary Cincinnati Area | Notary Cincy',
  metaDescription:
- 'Emergency notary for hospital, family & deadline crises in Cincinnati, Dayton & NKY. We prioritize urgent calls when available. Call/text (513) 437-1915.',
+ 'Emergency notary for hospital, family & deadline crises in Cincinnati, Dayton & NKY. We prioritize urgent calls when available.',
  heroLede:
  'When the situation cannot wait a hospital bedside, a sudden deadline, a family crisis call us first. We prioritize true emergencies whenever the schedule allows.',
  need: [
@@ -101,7 +101,7 @@ export const urgentServices: ServicePage[] = [
  steps: [
  {
   title: 'Call immediately do not wait',
-  text: 'Call (513) 437-1915 and say it is an emergency. Tell us the situation, location, and what must be signed.',
+  text: 'Contact us and say it is an emergency. Tell us the situation, location, and what must be signed.',
  },
  {
   title: 'We triage on the spot',
@@ -152,7 +152,7 @@ export const urgentServices: ServicePage[] = [
  {
   question: 'Do you answer emergency calls at night?',
   answer:
-  'We respond as quickly as we can, and after-hours visits happen when availability allows. Call (513) 437-1915 if we cannot make it, we will say so immediately rather than leave you waiting.',
+  'We respond as quickly as we can, and after-hours visits happen when availability allows. Contact us if we cannot make it, we will say so immediately rather than leave you waiting.',
  },
  {
   question: 'The hospital says only family can visit. Can you still come?',
@@ -174,7 +174,7 @@ export const urgentServices: ServicePage[] = [
  category: 'urgent-after-hours',
  seoTitle: 'Last-Minute Notary Appointments | Notary Cincy',
  metaDescription:
- 'Forgot the notarization? Last-minute mobile notary in Cincinnati, Dayton & Northern Kentucky, schedule permitting. Call/text (513) 437-1915 right now.',
+ 'Forgot the notarization? Last-minute mobile notary in Cincinnati, Dayton & Northern Kentucky, schedule permitting.',
  heroLede:
  'Everyone forgets the notary line until the end. If you just discovered a document needs a seal, call or text short-notice appointments happen whenever the schedule allows.',
  need: [
@@ -184,7 +184,7 @@ export const urgentServices: ServicePage[] = [
  steps: [
  {
   title: 'Text us the moment you notice',
-  text: 'Text (513) 437-1915 with a photo or name of the document, your location, and when it is due.',
+  text: 'Contact us with a photo or name of the document, your location, and when it is due.',
  },
  {
   title: 'Get the next opening',
@@ -230,7 +230,7 @@ export const urgentServices: ServicePage[] = [
  {
   question: 'How little notice is too little?',
   answer:
-  'There is no minimum call or text (513) 437-1915 and ask. The answer depends on the day’s schedule and your location, and you will get it within minutes.',
+  'There is no minimum contact us and ask. The answer depends on the day’s schedule and your location, and you will get it within minutes.',
  },
  {
   question: 'I already signed the document. Is it ruined?',
@@ -257,7 +257,7 @@ export const urgentServices: ServicePage[] = [
  category: 'urgent-after-hours',
  seoTitle: 'After Hours Notary Cincinnati | Evening Mobile Notary Service | Notary Cincy',
  metaDescription:
- 'Evening notary appointments after work across Cincinnati, Dayton & Northern Kentucky, when available. Mobile, professional. Call/text (513) 437-1915.',
+ 'Evening notary appointments after work across Cincinnati, Dayton & Northern Kentucky, when available. Mobile, professional.',
  heroLede:
  'Banks close at five. Documents don’t care. Evening appointments at your home or office, when availability allows sign after dinner instead of skipping work.',
  need: [
@@ -267,7 +267,7 @@ export const urgentServices: ServicePage[] = [
  steps: [
  {
   title: 'Request an evening slot',
-  text: 'Call or text (513) 437-1915 with your location and preferred time after 5 PM. Booking ahead secures the slot.',
+  text: 'Contact us with your location and preferred time after 5 PM. Booking ahead secures the slot.',
  },
  {
   title: 'Confirm the details by text',
@@ -312,7 +312,7 @@ export const urgentServices: ServicePage[] = [
  {
   question: 'How late do evening appointments run?',
   answer:
-  'It varies by day. Early evening (5–8 PM) is most commonly available; later slots happen case by case. Call or text (513) 437-1915 for tonight’s reality.',
+  'It varies by day. Early evening (5–8 PM) is most commonly available; later slots happen case by case. Contact us for tonight’s reality.',
  },
  {
   question: 'Is there an after-hours surcharge?',
@@ -339,7 +339,7 @@ export const urgentServices: ServicePage[] = [
  category: 'urgent-after-hours',
  seoTitle: 'Weekend Notary Saturday & Sunday | Notary Cincy',
  metaDescription:
- 'Saturday & Sunday mobile notary in Cincinnati, Dayton & Northern Kentucky, schedule permitting. Weekend signings at your door. Call/text (513) 437-1915.',
+ 'Saturday & Sunday mobile notary in Cincinnati, Dayton & Northern Kentucky, schedule permitting. Weekend signings at your door.',
  heroLede:
  'Saturday and Sunday appointments for the documents that cannot wait until Monday vehicle sales, weekend closings, and family paperwork while everyone is home.',
  need: [
@@ -349,7 +349,7 @@ export const urgentServices: ServicePage[] = [
  steps: [
  {
   title: 'Book your weekend slot early',
-  text: 'Call or text (513) 437-1915 by Friday if you can. Include location, document type, and preferred window.',
+  text: 'Contact us by Friday if you can. Include location, document type, and preferred window.',
  },
  {
   title: 'We confirm Saturday or Sunday timing',
@@ -395,7 +395,7 @@ export const urgentServices: ServicePage[] = [
  {
   question: 'Are you available every weekend?',
   answer:
-  'Weekend availability varies appointments are offered when the schedule permits, and early booking is the best guarantee. Call or text (513) 437-1915 to check this weekend.',
+  'Weekend availability varies appointments are offered when the schedule permits, and early booking is the best guarantee. Contact us to check this weekend.',
  },
  {
   question: 'Can you notarize a car title in a parking lot on Saturday?',
