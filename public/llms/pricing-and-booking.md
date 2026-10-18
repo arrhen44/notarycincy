@@ -10,7 +10,6 @@ Notary Cincy publishes clear package pricing before appointments. Final scope is
 
 ## How to Book
 
-The primary booking link is https://calendly.com/arrhen44/notary-appointment.
 
 For urgent same-day availability, contact us.
 
@@ -20,4 +19,4 @@ Bring the unsigned document, current government-issued photo ID for each signer,
 
 ## Direct Answer
 
-A mobile notary appointment with Notary Cincy can be booked online through Calendly. Package pricing starts at $35.
+Notary Cincy is temporarily closed and is not accepting appointments or bookings at this time.

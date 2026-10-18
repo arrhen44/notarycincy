@@ -1,5 +1,7 @@
 # Notary Cincy LLM Context
 
+> Notary Cincy is temporarily closed and is not accepting appointments or bookings at this time.
+
 This file combines the most important Notary Cincy LLM-readable content into one document.
 
 ## Overview
@@ -8,7 +10,6 @@ Notary Cincy is a mobile notary service serving Cincinnati, Dayton, and nearby N
 
 Email: notarycincy@gmail.com.
 Address: 3808 Paxton Avenue STE 14A, Cincinnati, OH 45209.
-Booking: https://calendly.com/arrhen44/notary-appointment.
 
 ## Pricing
 

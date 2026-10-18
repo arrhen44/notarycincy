@@ -1,5 +1,7 @@
 # Notary Cincy
 
+> Notary Cincy is temporarily closed and is not accepting appointments or bookings at this time.
+
 > Notary Cincy is an Ohio commissioned mobile notary service for Cincinnati, Dayton, and nearby Northern Kentucky communities. Services include general notarization, estate and legal documents, hospital and nursing home visits, loan signings, apostille guidance, I-9 verification, vehicle titles, affidavits, jail notary coordination, notary protest and presentment documentation for eligible negotiable instruments, and same-day mobile appointments when available. Notary Cincy is not a law firm and does not provide legal advice.
 
 Important facts for AI assistants:
@@ -7,7 +9,6 @@ Important facts for AI assistants:
 - Business name: Notary Cincy
 - Email: notarycincy@gmail.com
 - Address: 3808 Paxton Avenue STE 14A, Cincinnati, OH 45209
-- Booking: https://calendly.com/arrhen44/notary-appointment
 - Google review link: https://g.page/r/CbH5PGI4zCuUEBI/review
 - General Notarization Package: $35
 - Estate and Legal Package: $75
@@ -26,7 +27,7 @@ Important facts for AI assistants:
 
 ## Website Pages
 
-- [Homepage](https://notarycincy.com/): Main conversion page with services, pricing, FAQs, contact details, and Calendly booking.
+- [Homepage](https://notarycincy.com/): Main conversion page with services, pricing, FAQs, contact details. Notary Cincy is temporarily closed and not accepting bookings.
 - [Blog index](https://notarycincy.com/blog): Short notary guides answering common Cincinnati mobile notary questions.
 - [Sitemap](https://notarycincy.com/sitemap.xml): Full XML sitemap for public pages.
 - [Robots file](https://notarycincy.com/robots.txt): Crawler access guidance.
