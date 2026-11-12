@@ -1,23 +1,7 @@
-import { allServices } from '../data/services';
-import { blogPosts, business, locations, servicePages } from '../data/site';
+import { business } from '../data/site';
 
-const urls = [
- '',
- 'llms.txt',
- 'llms-full.txt',
- 'llms/notarycincy-overview.md',
- 'llms/pricing-and-booking.md',
- 'llms/services.md',
- 'llms/service-areas.md',
- 'llms/faq.md',
- 'llms/aeo-strategy.md',
- 'blog',
- 'services',
- ...allServices.map((service) => `services/${service.slug}`),
- ...servicePages.map((page) => page.slug),
- ...locations.map((location) => `locations/${location.slug}`),
- ...blogPosts.map((post) => `blog/${post.slug}`),
-];
+// Temporarily closed: only the homepage is published.
+const urls = [''];
 
 export function GET() {
  const body = `<?xml version="1.0" encoding="UTF-8"?>

@@ -1,52 +1,73 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Nav from '../components/Nav.astro';
-import Hero from '../components/Hero.astro';
-import ClosedNotice from '../components/ClosedNotice.astro';
-import Services from '../components/Services.astro';
-import Pricing from '../components/Pricing.astro';
-import HomepageCtas from '../components/HomepageCtas.astro';
-import Coverage from '../components/Coverage.astro';
-import WhyUs from '../components/WhyUs.astro';
-import Process from '../components/Process.astro';
-import Testimonials from '../components/Testimonials.astro';
-import BlogPreview from '../components/BlogPreview.astro';
-import FAQ from '../components/FAQ.astro';
-import Contact from '../components/Contact.astro';
-import Footer from '../components/Footer.astro';
-import StickyMobileCTA from '../components/StickyMobileCTA.astro';
-import { faqItems } from '../data/site';
-
-const faqSchema = {
- '@context': 'https://schema.org',
- '@type': 'FAQPage',
- mainEntity: faqItems.map((item) => ({
- '@type': 'Question',
- name: item.question,
- acceptedAnswer: {
- '@type': 'Answer',
- text: item.answer,
- },
- })),
-};
+import { business } from '../data/site';
 ---
 
-<Layout schema={faqSchema}>
- <Nav />
- <main>
- <ClosedNotice />
- <Hero />
- <Services />
- <Pricing />
- <HomepageCtas />
- <Coverage />
- <WhyUs />
- <Process />
- <Testimonials />
- <BlogPreview />
- <FAQ />
- <Contact />
+<Layout
+ title={`${business.name} | Temporarily Closed`}
+ description={`${business.name} is temporarily closed and is not accepting appointments or bookings at this time.`}
+>
+ <main class="closed-page">
+ <div class="closed-card">
+  <span class="closed-wordmark">Notary<span>Cincy</span></span>
+  <span class="closed-label">Temporarily Closed</span>
+  <h1>We're temporarily closed.</h1>
+  <p>
+  We apologize for the inconvenience. Notary Cincy is on hold for now and is not
+  accepting appointments or bookings at this time. Thank you for your patience and
+  support. We look forward to serving you again.
+  </p>
+ </div>
  </main>
- <Footer />
- <StickyMobileCTA />
 </Layout>
+
+<style>
+.closed-page {
+ min-height: 100vh;
+ min-height: 100dvh;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding: 32px 16px;
+ background: var(--navy);
+ color: var(--white);
+}
+
+.closed-card {
+ max-width: 640px;
+ text-align: center;
+}
+
+.closed-wordmark {
+ display: block;
+ font-size: 1.5rem;
+ font-weight: 800;
+ letter-spacing: -0.02em;
+ margin-bottom: 40px;
+}
+
+.closed-wordmark span {
+ color: var(--orange);
+}
+
+.closed-label {
+ display: inline-block;
+ font-size: 0.75rem;
+ font-weight: 800;
+ letter-spacing: 0.12em;
+ text-transform: uppercase;
+ color: var(--orange);
+ margin-bottom: 12px;
+}
+
+.closed-card h1 {
+ color: var(--white);
+ margin: 0 0 16px;
+}
+
+.closed-card p {
+ margin: 0;
+ line-height: 1.7;
+ color: rgba(255, 255, 255, 0.85);
+}
+</style>

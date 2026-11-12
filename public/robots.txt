@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://notarycincy.com/sitemap.xml
-LLMs: https://notarycincy.com/llms.txt
